@@ -1,6 +1,14 @@
+
+--==================================================
+-- Urban Reload
+-- GameSense UI Edition
+--==================================================
+
+-- Load GameSense Library (Aegis method)
+
 local ok, Library = pcall(function()
     loadstring(game:HttpGet(
-        "https://raw.githubusercontent.com/Interception-m/Matcha-UI-Shit/refs/heads/main/gamesense_lib.lua"
+        "https://raw.githubusercontent.com/BodyYaw/Matcha-lua/refs/heads/main/Gamesense%20lib"
     ))()
 
     return _G.Library
@@ -11,11 +19,19 @@ if not ok or type(Library) ~= "table" then
     return
 end
 
+--==================================================
+-- Library Settings
+--==================================================
+
 local HUB = "Urban Reload"
 
 Library.UI.Name = HUB
 Library.UI.NameSplit = 4
 Library.UI.WatermarkClock = false
+
+--==================================================
+-- Window
+--==================================================
 
 local Window = Library:Window({
     Name = HUB,
@@ -28,6 +44,10 @@ local Main = Window:CreateTab({
 })
 
 Window:SetTab(1)
+
+--==================================================
+-- Section Helper (Aegis Style)
+--==================================================
 
 local function Box(Tab, Name, Column, ColumnSpan, Row, RowSpan, Fixed)
     return Tab:Section({
@@ -42,6 +62,10 @@ local function Box(Tab, Name, Column, ColumnSpan, Row, RowSpan, Fixed)
         Resizable = not Fixed
     })
 end
+
+--==================================================
+-- State
+--==================================================
 
 local farmEnabled = false
 local autoCollect = true
@@ -83,6 +107,10 @@ local zombies = {}
 local skipped = {}
 
 local lastError = nil
+
+--==================================================
+-- Autofarm UI
+--==================================================
 
 local Farm = Box(
     Main,
@@ -134,6 +162,10 @@ Farm:Toggle({
     end
 })
 
+--==================================================
+-- Aiming UI
+--==================================================
+
 local Aim = Box(
     Main,
     "Aiming",
@@ -179,6 +211,10 @@ Aim:Slider({
     end
 })
 
+--==================================================
+-- Camera UI
+--==================================================
+
 local Camera = Box(
     Main,
     "Camera",
@@ -208,11 +244,19 @@ Camera:Slider({
     end
 })
 
+--==================================================
+-- Control UI
+--==================================================
+
 local Control = Box(
     Main,
     "Control",
     0, 12, 24, 24
 )
+
+--==================================================
+-- Constants
+--==================================================
 
 local MAX_STEP = 65
 local MAX_SNAP_STEP = 500
@@ -230,6 +274,10 @@ local DAMAGE_TIMEOUT = 2.5
 local SKIP_DURATION = 4
 
 local ADS_SETTLE_TIME = 0.12
+
+--==================================================
+-- Utility
+--==================================================
 
 local function clamp(Value, Limit)
     return math.max(
@@ -266,6 +314,10 @@ local function holdADS(now)
         adsSince = now
     end
 end
+
+--==================================================
+-- Zombie Detection
+--==================================================
 
 local function isZombie(model)
     return model.Name == "Hood1"
@@ -313,6 +365,10 @@ local function refreshZombies()
     end
 end
 
+--==================================================
+-- Screen Position
+--==================================================
+
 local function screenError(model)
     local _, head = getParts(model)
 
@@ -337,6 +393,10 @@ local function screenError(model)
 
     return dx, dy, math.sqrt(dx * dx + dy * dy)
 end
+
+--==================================================
+-- Target Selection
+--==================================================
 
 local function chooseTarget(now)
     local camera = workspace.CurrentCamera
@@ -373,6 +433,10 @@ local function chooseTarget(now)
 
     return best
 end
+
+--==================================================
+-- Target Management
+--==================================================
 
 local function clearTarget(now, skip)
     if skip and target then
@@ -420,6 +484,10 @@ local function acquireTarget(now)
     targetStill = false
 end
 
+--==================================================
+-- Stationary Detection
+--==================================================
+
 local function updateStillness(now)
     local _, _, root = getParts(target)
 
@@ -456,6 +524,10 @@ local function updateStillness(now)
     end
 end
 
+--==================================================
+-- Aiming
+--==================================================
+
 local function aimAtTarget()
     local dx, dy, error = screenError(target)
 
@@ -470,6 +542,10 @@ local function aimAtTarget()
 
     return error <= SHOOT_RADIUS
 end
+
+--==================================================
+-- Camera Snap Back
+--==================================================
 
 local function snapForward()
     if not savedForward then
@@ -514,6 +590,10 @@ local function snapForward()
     mousemoverel(turnX, turnY)
 end
 
+--==================================================
+-- Health Monitoring
+--==================================================
+
 local function updateTargetHealth(now)
     local humanoid = getParts(target)
 
@@ -543,6 +623,10 @@ local function updateTargetHealth(now)
     end
 end
 
+--==================================================
+-- Auto Collect
+--==================================================
+
 local function collectCoins(now)
     if now - lastCoin >= COIN_INTERVAL then
         keypress(0x46)
@@ -555,7 +639,13 @@ local function collectCoins(now)
     end
 end
 
+--==================================================
+-- Main Autofarm
+--==================================================
+
 local function updateAutofarm()
+
+    -- F1 Toggle
 
     local down = iskeypressed(0x70)
 
@@ -568,6 +658,8 @@ local function updateAutofarm()
     local now = os.clock()
 
     local requested = farmEnabled
+
+    -- State Change
 
     if requested ~= enabled then
         enabled = requested
@@ -595,16 +687,24 @@ local function updateAutofarm()
         end
     end
 
+    -- Autofarm Running
+
     if enabled and isrbxactive() then
+
+        -- Refresh Zombies
 
         if now - lastRefresh >= REFRESH_INTERVAL then
             refreshZombies()
             lastRefresh = now
         end
 
+        -- Auto Collect
+
         if autoCollect then
             collectCoins(now)
         end
+
+        -- Check Target
 
         if target then
             if not getParts(target) then
@@ -614,9 +714,13 @@ local function updateAutofarm()
             end
         end
 
+        -- Acquire Target
+
         if not target and now >= pauseUntil then
             acquireTarget(now)
         end
+
+        -- Target Processing
 
         if target then
 
@@ -683,6 +787,10 @@ local function updateAutofarm()
     end
 end
 
+--==================================================
+-- Unload Button
+--==================================================
+
 Control:Button({
     Name = "Unload",
     Confirmation = true,
@@ -692,9 +800,17 @@ Control:Button({
     end
 })
 
+--==================================================
+-- Initialize
+--==================================================
+
 Library:Init()
 
 print("Urban Reload GameSense UI Loaded")
+
+--==================================================
+-- Main Loop
+--==================================================
 
 while not unloading do
 
@@ -709,6 +825,10 @@ while not unloading do
 
     task.wait(0.02)
 end
+
+--==================================================
+-- Cleanup
+--==================================================
 
 enabled = false
 farmEnabled = false
