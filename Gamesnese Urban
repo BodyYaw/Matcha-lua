@@ -85,7 +85,7 @@ local useADS = true
 local stationaryCheck = true
 local snapEnabled = true
 
-local AIM_SPEED = 0.80
+local AIM_SPEED = 0.1
 local SHOOT_RADIUS = 22
 local STILL_WAIT = 0.25
 local SNAP_SPEED = 3.0
@@ -126,8 +126,7 @@ local lastError = nil
 
 local autoOpenEnabled = false
 
--- 固定移动速度 0.8
-local CRATE_MOVE_SPEED = 0.8
+local CRATE_MOVE_SPEED = 0.1
 
 local crateF2WasDown = false
 local crateBusy = false
@@ -138,7 +137,7 @@ local OPEN_Y = 755
 local SKIP_X = 1776
 local SKIP_Y = 1020
 
-local OPEN_WAIT = 0.8
+local OPEN_WAIT = 0.3
 local SKIP_WAIT = 0.12
 local CRATE_CYCLE_WAIT = 0.3
 
@@ -211,7 +210,7 @@ Aim:Slider({
     Flag = "ur_aim_speed",
     Min = 0.1,
     Max = 2,
-    Default = 0.8,
+    Default = 0.1,
     Decimal = 0.01,
 
     Callback = function(Value)
@@ -250,7 +249,7 @@ Aim:Slider({
     Flag = "ur_still_wait",
     Min = 0.05,
     Max = 1,
-    Default = 0.25,
+    Default = 0.05,
     Decimal = 0.01,
 
     Callback = function(Value)
@@ -333,7 +332,6 @@ local AutoOpenToggle = SettingsBox:Toggle({
     end
 })
 
--- 已删除 Mouse Move Speed 滑块
 
 SettingsBox:Label({
     Message = "F2 - Auto Open On / Off"
@@ -344,7 +342,7 @@ SettingsBox:Label({
 })
 
 SettingsBox:Label({
-    Message = "Open x2: 1170, 755"
+    Message = "Double click: 1170, 755"
 })
 
 SettingsBox:Label({
@@ -352,7 +350,7 @@ SettingsBox:Label({
 })
 
 SettingsBox:Label({
-    Message = "Move Speed: 0.8"
+    Message = "Move Speed: 0.1"
 })
 
 --==================================================
@@ -1131,7 +1129,7 @@ Control:Button({
 
 Library:Init()
 
-print("Urban Reload GameSense UI Loaded")
+print("Get good get gamesense")
 
 --==================================================
 -- Main Loop
