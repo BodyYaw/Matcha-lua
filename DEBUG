@@ -1,0 +1,1573 @@
+[11:41:48] : [UR WEAPON SCAN] ========== SCAN START ==========
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: AUG
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 23
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba390c0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: FrontSight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > FrontSight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba39080
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba39040
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mag > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba39020
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Sight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Sight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba39000
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: M4
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 88
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Handle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38fe0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38fc0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Dust Cover
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38f80
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38f60
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Details
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38f40
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Top Base
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38f20
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38f00
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ee0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Part
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ec0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Reciever
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ea0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Stock
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38e80
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: M4
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 49
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Handle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38e60
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38e40
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Dust Cover
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38e20
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38e00
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Details
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38de0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Top Base
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38dc0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38da0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Part
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38d80
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Reciever
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38d60
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Stock
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38d40
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:48] : [UR WEAPON SCAN] MeshId: nil
+[11:41:48] : [UR WEAPON SCAN] TextureId: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: magnifier_3x
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_magnifier_3x > magnifier_3x
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38d20
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: default_flashlight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_FlashlightGreen > default_flashlight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38d00
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_FlashlightGreen > default_flashlight > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:48] : [UR WEAPON SCAN] MeshId: nil
+[11:41:48] : [UR WEAPON SCAN] TextureId: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: RoundMag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_Drum > RoundMag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ce0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Arme_03
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_Bipod > Arme_03
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38cc0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: M4
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 76
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Handle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ca0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38c80
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Dust Cover
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38c60
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38c40
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Details
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38c20
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Top Base
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38c00
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38be0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38bc0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Part
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ba0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Reciever
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38b80
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Stock
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38b60
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] TEXTURE OBJECT: SkinFlow
+[11:41:48] : [UR WEAPON SCAN] CLASS: Texture
+[11:41:48] : [UR WEAPON SCAN] Texture: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: MuzzleBrake
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_HBarrel > MuzzleBrake
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38b40
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: magnifier_3x
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_magnifier_3x > magnifier_3x
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38b20
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: skeleton_grip
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_skeleton_grip > skeleton_grip
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38b00
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: default_laser_green
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_LaserGreen > default_laser_green
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ae0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:48] : [UR WEAPON SCAN] MeshId: nil
+[11:41:48] : [UR WEAPON SCAN] TextureId: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: AUG
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 31
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38ac0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38aa0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:48] : [UR WEAPON SCAN] MeshId: nil
+[11:41:48] : [UR WEAPON SCAN] TextureId: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: elcan_specter
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mod_elcan_specter > elcan_specter
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38a80
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Arme_03
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mod_Bipod > Arme_03
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38a60
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: RoundMag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mod_Drum > RoundMag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38a40
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: default_laser_purple
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mod_LaserPurple > default_laser_purple
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38a20
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:48] : [UR WEAPON SCAN] MeshId: nil
+[11:41:48] : [UR WEAPON SCAN] TextureId: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: M4
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 50
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Handle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38a00
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba389c0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Dust Cover
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba389a0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38980
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Details
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38960
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Top Base
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38940
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38920
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38900
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Part
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba388e0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Reciever
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba388c0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Stock
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba388a0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SwampSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock > SwampSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: magnifier_3x
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_magnifier_3x > magnifier_3x
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38880
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: default_laser_red
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_LaserRed > default_laser_red
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38860
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:48] : [UR WEAPON SCAN] MeshId: nil
+[11:41:48] : [UR WEAPON SCAN] TextureId: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: AUG
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 21
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38840
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: FrontSight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > FrontSight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38820
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > FrontSight > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38800
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mag > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba387e0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Sight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Sight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba387c0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Sight > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: AUG
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 21
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba387a0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Barrel > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: FrontSight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > FrontSight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38780
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > FrontSight > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38760
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38740
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Muzzle > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Sight
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Sight
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38720
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > AUG > Sight > SurfaceAppearance
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] ================================
+[11:41:48] : [UR WEAPON SCAN] MODEL: M4
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4
+[11:41:48] : [UR WEAPON SCAN] CLASS: Model
+[11:41:48] : [UR WEAPON SCAN] DESCENDANTS: 53
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Handle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38700
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Handle > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Barrel
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba386e0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Barrel > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Dust Cover
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba386c0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Dust Cover > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba386a0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Buffer Tube > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Details
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38680
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Details > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Top Base
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38660
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Top Base > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Mag
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mag
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38640
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Muzzle
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38620
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Muzzle > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Part
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38600
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Part > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Reciever
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba385e0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Reciever > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Stock
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba385c0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] SURFACE APPEARANCE: GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Stock > GlossGreenSA
+[11:41:48] : [UR WEAPON SCAN] ColorMap: nil
+[11:41:48] : [UR WEAPON SCAN] NormalMap: nil
+[11:41:48] : [UR WEAPON SCAN] RoughnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] MetalnessMap: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: skeleton_grip
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:48] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_skeleton_grip > skeleton_grip
+[11:41:48] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:48] : [UR WEAPON SCAN] TextureID: 
+[11:41:48] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba385a0
+[11:41:48] : [UR WEAPON SCAN] Material: nil
+[11:41:48] : [UR WEAPON SCAN] Transparency: 0
+[11:41:48] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:48] : [UR WEAPON SCAN] --------------------------------
+[11:41:48] : [UR WEAPON SCAN] MESH: Optic
+[11:41:48] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:49] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_reflex > Optic
+[11:41:49] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:49] : [UR WEAPON SCAN] TextureID: 
+[11:41:49] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38580
+[11:41:49] : [UR WEAPON SCAN] Material: nil
+[11:41:49] : [UR WEAPON SCAN] Transparency: 0
+[11:41:49] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:49] : [UR WEAPON SCAN] --------------------------------
+[11:41:49] : [UR WEAPON SCAN] MESH: default_laser_blue
+[11:41:49] : [UR WEAPON SCAN] CLASS: MeshPart
+[11:41:49] : [UR WEAPON SCAN] PATH: Ugc > Workspace > FX > M4 > Mod_LaserBlue > default_laser_blue
+[11:41:49] : [UR WEAPON SCAN] MeshId: failed to fetch text
+[11:41:49] : [UR WEAPON SCAN] TextureID: 
+[11:41:49] : [UR WEAPON SCAN] Color: Color3: 0x000000006ba38560
+[11:41:49] : [UR WEAPON SCAN] Material: nil
+[11:41:49] : [UR WEAPON SCAN] Transparency: 0
+[11:41:49] : [UR WEAPON SCAN] LocalTransparencyModifier: nil
+[11:41:49] : [UR WEAPON SCAN] --------------------------------
+[11:41:49] : [UR WEAPON SCAN] SPECIAL MESH: Mesh
+[11:41:49] : [UR WEAPON SCAN] MeshId: nil
+[11:41:49] : [UR WEAPON SCAN] TextureId: nil
+[11:41:49] : [UR WEAPON SCAN] ========== SCAN SUMMARY ==========
+[11:41:49] : [UR WEAPON SCAN] Models: 9
+[11:41:49] : [UR WEAPON SCAN] MeshParts: 88
+[11:41:49] : [UR WEAPON SCAN] ========== SCAN COMPLETE ==========
