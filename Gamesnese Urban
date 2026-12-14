@@ -4,14 +4,18 @@
 -- GameSense UI Edition
 --==================================================
 
--- Load GameSense Library (Aegis method)
+--==================================================
+-- Load GameSense Library
+--==================================================
 
 local ok, Library = pcall(function()
+
     loadstring(game:HttpGet(
         "https://raw.githubusercontent.com/BodyYaw/Matcha-lua/refs/heads/main/Gamesense%20lib"
     ))()
 
     return _G.Library
+
 end)
 
 if not ok or type(Library) ~= "table" then
@@ -43,24 +47,32 @@ local Main = Window:CreateTab({
     Name = "MAIN"
 })
 
+local Settings = Window:CreateTab({
+    Name = "SETTINGS"
+})
+
 Window:SetTab(1)
 
 --==================================================
--- Section Helper (Aegis Style)
+-- Section Helper
 --==================================================
 
 local function Box(Tab, Name, Column, ColumnSpan, Row, RowSpan, Fixed)
+
     return Tab:Section({
         Name = Name,
+
         Grid = {
             Column,
             ColumnSpan,
             Row,
             RowSpan
         },
+
         Movable = not Fixed,
         Resizable = not Fixed
     })
+
 end
 
 --==================================================
@@ -107,6 +119,28 @@ local zombies = {}
 local skipped = {}
 
 local lastError = nil
+
+--==================================================
+-- Auto Open Crates State
+--==================================================
+
+local autoOpenEnabled = false
+
+-- 固定移动速度 0.8
+local CRATE_MOVE_SPEED = 0.8
+
+local crateF2WasDown = false
+local crateBusy = false
+
+local OPEN_X = 1170
+local OPEN_Y = 755
+
+local SKIP_X = 1776
+local SKIP_Y = 1020
+
+local OPEN_WAIT = 0.8
+local SKIP_WAIT = 0.12
+local CRATE_CYCLE_WAIT = 0.3
 
 --==================================================
 -- Autofarm UI
@@ -177,11 +211,18 @@ Aim:Slider({
     Flag = "ur_aim_speed",
     Min = 0.1,
     Max = 2,
-    Default = 0.1,
+    Default = 0.8,
     Decimal = 0.01,
 
     Callback = function(Value)
-        AIM_SPEED = Value
+
+        local speed = tonumber(Value)
+
+        if speed then
+            AIM_SPEED = math.clamp(speed, 0.1, 2)
+            print("Aim Speed Updated:", AIM_SPEED)
+        end
+
     end
 })
 
@@ -194,7 +235,13 @@ Aim:Slider({
     Decimal = 1,
 
     Callback = function(Value)
-        SHOOT_RADIUS = Value
+
+        local number = tonumber(Value)
+
+        if number then
+            SHOOT_RADIUS = number
+        end
+
     end
 })
 
@@ -207,7 +254,13 @@ Aim:Slider({
     Decimal = 0.01,
 
     Callback = function(Value)
-        STILL_WAIT = Value
+
+        local number = tonumber(Value)
+
+        if number then
+            STILL_WAIT = number
+        end
+
     end
 })
 
@@ -240,7 +293,13 @@ Camera:Slider({
     Decimal = 0.01,
 
     Callback = function(Value)
-        SNAP_SPEED = Value
+
+        local number = tonumber(Value)
+
+        if number then
+            SNAP_SPEED = number
+        end
+
     end
 })
 
@@ -253,6 +312,48 @@ local Control = Box(
     "Control",
     0, 12, 24, 24
 )
+
+--==================================================
+-- SETTINGS UI
+--==================================================
+
+local SettingsBox = Box(
+    Settings,
+    "Auto Open Crates",
+    0, 24, 0, 24
+)
+
+local AutoOpenToggle = SettingsBox:Toggle({
+    Name = "Auto Open Crates",
+    Flag = "ur_auto_crates",
+    Default = false,
+
+    Callback = function(State)
+        autoOpenEnabled = State == true
+    end
+})
+
+-- 已删除 Mouse Move Speed 滑块
+
+SettingsBox:Label({
+    Message = "F2 - Auto Open On / Off"
+})
+
+SettingsBox:Label({
+    Message = "Resolution: 1920 x 1080"
+})
+
+SettingsBox:Label({
+    Message = "Open x2: 1170, 755"
+})
+
+SettingsBox:Label({
+    Message = "Skip: 1776, 1020"
+})
+
+SettingsBox:Label({
+    Message = "Move Speed: 0.8"
+})
 
 --==================================================
 -- Constants
@@ -280,39 +381,202 @@ local ADS_SETTLE_TIME = 0.12
 --==================================================
 
 local function clamp(Value, Limit)
+
     return math.max(
         -Limit,
         math.min(Value, Limit)
     )
+
 end
 
 local function releaseFire()
+
     if leftHeld then
         pcall(mouse1release)
         leftHeld = false
     end
+
 end
 
 local function releaseADS()
+
     if rightHeld then
         pcall(mouse2release)
         rightHeld = false
     end
 
     adsSince = nil
+
 end
 
 local function releaseAll()
+
     releaseFire()
     releaseADS()
+
 end
 
 local function holdADS(now)
+
     if not rightHeld then
         mouse2press()
         rightHeld = true
         adsSince = now
     end
+
+end
+
+--==================================================
+-- Crate Mouse Movement
+--==================================================
+
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+local CrateMouse = LocalPlayer:GetMouse()
+
+local function moveCrateMouse(x, y)
+
+    if not CrateMouse then
+        return false
+    end
+
+    local startX = CrateMouse.X
+    local startY = CrateMouse.Y
+
+    local dx = x - startX
+    local dy = y - startY
+
+    local distance = math.sqrt(
+        dx * dx + dy * dy
+    )
+
+    local duration = math.clamp(
+        distance / (0.8 * 2500),
+        0.05,
+        1.5
+    )
+
+    local steps = math.max(
+        1,
+        math.floor(duration / 0.01)
+    )
+
+    for i = 1, steps do
+
+        if unloading or not autoOpenEnabled then
+            return false
+        end
+
+        local alpha = i / steps
+
+        local currentX = startX + dx * alpha
+        local currentY = startY + dy * alpha
+
+        mousemoveabs(
+            math.floor(currentX),
+            math.floor(currentY)
+        )
+
+        task.wait(duration / steps)
+
+    end
+
+    return true
+
+end
+
+--==================================================
+-- Auto Open Crates
+--==================================================
+
+local function runCrateCycle()
+
+    if not moveCrateMouse(OPEN_X, OPEN_Y) then
+        return
+    end
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    mouse1click()
+
+    task.wait(OPEN_WAIT)
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    if not moveCrateMouse(SKIP_X, SKIP_Y) then
+        return
+    end
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    mouse1click()
+
+    task.wait(SKIP_WAIT)
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    mouse1click()
+
+    task.wait(CRATE_CYCLE_WAIT)
+
+end
+
+local function updateAutoOpen()
+
+    local down = iskeypressed(0x71)
+
+    if down and not crateF2WasDown then
+
+        AutoOpenToggle:Set(
+            not AutoOpenToggle:Get()
+        )
+
+    end
+
+    crateF2WasDown = down
+
+    if not autoOpenEnabled or unloading then
+        return
+    end
+
+    if crateBusy then
+        return
+    end
+
+    crateBusy = true
+
+    task.spawn(function()
+
+        local ok, err = pcall(function()
+
+            while autoOpenEnabled and not unloading do
+
+                if not isrbxactive() then
+                    task.wait(0.2)
+                else
+                    runCrateCycle()
+                end
+
+            end
+
+        end)
+
+        if not ok then
+            warn("Auto Crates Error:", tostring(err))
+        end
+
+        crateBusy = false
+
+    end)
+
 end
 
 --==================================================
@@ -320,13 +584,16 @@ end
 --==================================================
 
 local function isZombie(model)
+
     return model.Name == "Hood1"
         or model.Name == "Hood2"
         or model.Name == "Hood3"
         or model.Name == "Hood4"
+
 end
 
 local function getParts(model)
+
     if not model then
         return nil
     end
@@ -344,9 +611,11 @@ local function getParts(model)
     end
 
     return humanoid, head, root
+
 end
 
 local function refreshZombies()
+
     zombies = {}
 
     local hoodLocal = workspace:FindFirstChild("HoodLocal")
@@ -356,13 +625,18 @@ local function refreshZombies()
     end
 
     for _, enemy in ipairs(hoodLocal:GetChildren()) do
+
         if enemy:IsA("Model")
             and isZombie(enemy)
             and getParts(enemy)
         then
+
             table.insert(zombies, enemy)
+
         end
+
     end
+
 end
 
 --==================================================
@@ -370,6 +644,7 @@ end
 --==================================================
 
 local function screenError(model)
+
     local _, head = getParts(model)
 
     if not head then
@@ -392,6 +667,7 @@ local function screenError(model)
     local dy = screen.Y - camera.ViewportSize.Y / 2
 
     return dx, dy, math.sqrt(dx * dx + dy * dy)
+
 end
 
 --==================================================
@@ -399,6 +675,7 @@ end
 --==================================================
 
 local function chooseTarget(now)
+
     local camera = workspace.CurrentCamera
 
     if not camera then
@@ -409,14 +686,17 @@ local function chooseTarget(now)
     local bestScore = math.huge
 
     for _, model in ipairs(zombies) do
+
         if not skipped[model] or skipped[model] <= now then
 
             local _, _, root = getParts(model)
 
             if root then
+
                 local _, _, error = screenError(model)
 
                 if error then
+
                     local distance =
                         (root.Position - camera.CFrame.Position).Magnitude
 
@@ -426,12 +706,17 @@ local function chooseTarget(now)
                         bestScore = score
                         best = model
                     end
+
                 end
+
             end
+
         end
+
     end
 
     return best
+
 end
 
 --==================================================
@@ -439,6 +724,7 @@ end
 --==================================================
 
 local function clearTarget(now, skip)
+
     if skip and target then
         skipped[target] = now + SKIP_DURATION
     end
@@ -457,9 +743,11 @@ local function clearTarget(now, skip)
     releaseAll()
 
     pauseUntil = now + KILL_PAUSE
+
 end
 
 local function acquireTarget(now)
+
     local selected = chooseTarget(now)
 
     if not selected then
@@ -482,6 +770,7 @@ local function acquireTarget(now)
     lastSample = now
     stillSince = nil
     targetStill = false
+
 end
 
 --==================================================
@@ -489,6 +778,7 @@ end
 --==================================================
 
 local function updateStillness(now)
+
     local _, _, root = getParts(target)
 
     if not root then
@@ -513,15 +803,20 @@ local function updateStillness(now)
     lastSample = now
 
     if speed <= STILL_SPEED then
+
         if not stillSince then
             stillSince = now
         end
 
         targetStill = now - stillSince >= STILL_WAIT
+
     else
+
         stillSince = nil
         targetStill = false
+
     end
+
 end
 
 --==================================================
@@ -529,6 +824,7 @@ end
 --==================================================
 
 local function aimAtTarget()
+
     local dx, dy, error = screenError(target)
 
     if not error then
@@ -541,6 +837,7 @@ local function aimAtTarget()
     )
 
     return error <= SHOOT_RADIUS
+
 end
 
 --==================================================
@@ -548,6 +845,7 @@ end
 --==================================================
 
 local function snapForward()
+
     if not savedForward then
         return
     end
@@ -588,6 +886,7 @@ local function snapForward()
     )
 
     mousemoverel(turnX, turnY)
+
 end
 
 --==================================================
@@ -595,6 +894,7 @@ end
 --==================================================
 
 local function updateTargetHealth(now)
+
     local humanoid = getParts(target)
 
     if not humanoid then
@@ -609,6 +909,7 @@ local function updateTargetHealth(now)
     lastHealth = humanoid.Health
 
     if shootingSince then
+
         if now - lastDamage > DAMAGE_TIMEOUT then
             clearTarget(now, true)
         end
@@ -620,7 +921,9 @@ local function updateTargetHealth(now)
         if not error or error > SHOOT_RADIUS then
             clearTarget(now, true)
         end
+
     end
+
 end
 
 --==================================================
@@ -628,7 +931,9 @@ end
 --==================================================
 
 local function collectCoins(now)
+
     if now - lastCoin >= COIN_INTERVAL then
+
         keypress(0x46)
 
         task.wait(0.025)
@@ -636,7 +941,9 @@ local function collectCoins(now)
         keyrelease(0x46)
 
         lastCoin = now
+
     end
+
 end
 
 --==================================================
@@ -644,8 +951,6 @@ end
 --==================================================
 
 local function updateAutofarm()
-
-    -- F1 Toggle
 
     local down = iskeypressed(0x70)
 
@@ -659,9 +964,8 @@ local function updateAutofarm()
 
     local requested = farmEnabled
 
-    -- State Change
-
     if requested ~= enabled then
+
         enabled = requested
 
         clearTarget(now, false)
@@ -684,43 +988,52 @@ local function updateAutofarm()
             releaseAll()
 
             print("Autofarm OFF")
+
         end
+
     end
 
-    -- Autofarm Running
+    -- Pause Autofarm During Crate Opening
+
+    if autoOpenEnabled then
+
+        releaseAll()
+
+        return
+
+    end
 
     if enabled and isrbxactive() then
 
-        -- Refresh Zombies
-
         if now - lastRefresh >= REFRESH_INTERVAL then
-            refreshZombies()
-            lastRefresh = now
-        end
 
-        -- Auto Collect
+            refreshZombies()
+
+            lastRefresh = now
+
+        end
 
         if autoCollect then
             collectCoins(now)
         end
 
-        -- Check Target
-
         if target then
-            if not getParts(target) then
-                clearTarget(now, false)
-            else
-                updateTargetHealth(now)
-            end
-        end
 
-        -- Acquire Target
+            if not getParts(target) then
+
+                clearTarget(now, false)
+
+            else
+
+                updateTargetHealth(now)
+
+            end
+
+        end
 
         if not target and now >= pauseUntil then
             acquireTarget(now)
         end
-
-        -- Target Processing
 
         if target then
 
@@ -754,15 +1067,20 @@ local function updateAutofarm()
                 then
 
                     if not leftHeld then
+
                         mouse1press()
+
                         leftHeld = true
 
                         shootingSince = now
                         lastDamage = now
+
                     end
 
                 else
+
                     releaseFire()
+
                 end
 
             else
@@ -771,6 +1089,7 @@ local function updateAutofarm()
                 releaseADS()
 
                 shootingSince = nil
+
             end
 
         else
@@ -780,11 +1099,15 @@ local function updateAutofarm()
             if snapEnabled then
                 snapForward()
             end
+
         end
 
     else
+
         releaseAll()
+
     end
+
 end
 
 --==================================================
@@ -792,12 +1115,14 @@ end
 --==================================================
 
 Control:Button({
+
     Name = "Unload",
     Confirmation = true,
 
     Callback = function()
         unloading = true
     end
+
 })
 
 --==================================================
@@ -815,15 +1140,23 @@ print("Urban Reload GameSense UI Loaded")
 while not unloading do
 
     local ok, err = pcall(function()
+
+        updateAutoOpen()
+
         updateAutofarm()
+
     end)
 
     if not ok and err ~= lastError then
+
         warn("Hub error:", tostring(err))
+
         lastError = err
+
     end
 
     task.wait(0.02)
+
 end
 
 --==================================================
@@ -833,6 +1166,9 @@ end
 enabled = false
 farmEnabled = false
 
+autoOpenEnabled = false
+crateBusy = false
+
 target = nil
 savedForward = nil
 
@@ -840,4 +1176,4 @@ releaseAll()
 
 Library:Unload()
 
-print("Urban Reload Unloaded")
+print("Get Good Get Gamesense")
