@@ -1,0 +1,499 @@
+
+local Players = game:GetService("Players")
+local Camera = workspace.CurrentCamera
+
+local LIBRARY_URL = "https://raw.githubusercontent.com/BodyYaw/Matcha-lua/refs/heads/main/Gamesense%20lib"
+
+local CATEGORIES = {
+    { id = "FlareGun", label = "Flare Guns", color = Color3.fromRGB(255, 40, 90), enabled = false },
+    { id = "Vehicles", label = "Vehicles", color = Color3.fromRGB(0, 210, 255), enabled = false },
+    { id = "Sniper", label = "Snipers & DMRs", color = Color3.fromRGB(255, 170, 0), enabled = false },
+    { id = "AR", label = "Assault Rifles", color = Color3.fromRGB(255, 85, 85), enabled = false },
+    { id = "Scope", label = "Scopes", color = Color3.fromRGB(80, 255, 100), enabled = false },
+    { id = "Gear", label = "Armor / Helmets / Bags", color = Color3.fromRGB(100, 180, 255), enabled = false },
+    { id = "Medical", label = "Medical & Energy", color = Color3.fromRGB(255, 120, 200), enabled = false },
+    { id = "OtherWeapon", label = "SMGs / LMGs / Shotguns", color = Color3.fromRGB(190, 100, 255), enabled = false },
+    { id = "Ammo", label = "Ammunition", color = Color3.fromRGB(255, 240, 90), enabled = false },
+    { id = "Attachment", label = "Attachments", color = Color3.fromRGB(80, 220, 180), enabled = false },
+    { id = "Throwable", label = "Throwables & Explosives", color = Color3.fromRGB(200, 200, 200), enabled = false },
+    { id = "NPC", label = "NPC ESP", color = Color3.fromRGB(255, 0, 0), enabled = false },
+}
+
+local CATEGORY_MAP = {}
+
+for _, cat in ipairs(CATEGORIES) do
+    CATEGORY_MAP[cat.id] = cat
+end
+
+local LOOT_CATEGORIES = {
+    ["FlareGun"] = "FlareGun",
+
+    ["AWM"] = "Sniper", ["Kar98k"] = "Sniper", ["M24"] = "Sniper",
+    ["Mini14"] = "Sniper", ["Mk14"] = "Sniper", ["SKS"] = "Sniper",
+    ["SLR"] = "Sniper", ["VSS"] = "Sniper",
+
+    ["AKM"] = "AR", ["AUG"] = "AR", ["BerylM762"] = "AR",
+    ["Groza"] = "AR", ["HK416"] = "AR", ["M16A4"] = "AR", ["SCARL"] = "AR",
+
+    ["M249"] = "OtherWeapon", ["MicroUZI"] = "OtherWeapon", ["Tommy"] = "OtherWeapon",
+    ["UMP45"] = "OtherWeapon", ["Vector"] = "OtherWeapon", ["DBS"] = "OtherWeapon",
+    ["S12K"] = "OtherWeapon", ["S1897"] = "OtherWeapon", ["S686"] = "OtherWeapon",
+    ["Crossbow"] = "OtherWeapon", ["P18C"] = "OtherWeapon", ["P92"] = "OtherWeapon",
+    ["R1895"] = "OtherWeapon", ["Pan"] = "OtherWeapon", ["Machete"] = "OtherWeapon",
+    ["Crowbar"] = "OtherWeapon", ["Sickle"] = "OtherWeapon",
+
+    ["RedDot"] = "Scope", ["Holo"] = "Scope", ["Canted"] = "Scope",
+    ["Scope2x"] = "Scope", ["Scope3x"] = "Scope", ["Scope4x"] = "Scope",
+    ["Scope6x"] = "Scope", ["Scope8x"] = "Scope",
+
+    ["Helmet3"] = "Gear",
+    ["Vest3"] = "Gear",
+    ["Backpack3"] = "Gear",
+    ["Ghillie"] = "Gear",
+
+    ["MedKit"] = "Medical", ["FirstAid"] = "Medical", ["Bandage"] = "Medical",
+    ["Adrenaline"] = "Medical", ["Painkiller"] = "Medical", ["EnergyDrink"] = "Medical",
+
+    ["Ammo_300"] = "Ammo", ["Ammo_556"] = "Ammo", ["Ammo_762"] = "Ammo",
+    ["Ammo_9mm"] = "Ammo", ["Ammo_12g"] = "Ammo", ["Bolt_Crossbow"] = "Ammo",
+
+    ["Suppressor_AR"] = "Attachment", ["Suppressor_SMG"] = "Attachment", ["Suppressor_SR"] = "Attachment",
+    ["Comp_AR"] = "Attachment", ["Comp_SMG"] = "Attachment", ["Comp_SR"] = "Attachment",
+    ["FlashHider_AR"] = "Attachment", ["FlashHider_SMG"] = "Attachment", ["FlashHider_SR"] = "Attachment",
+    ["MuzzleBrake"] = "Attachment", ["Choke"] = "Attachment", ["Duckbill"] = "Attachment",
+    ["ExtMag_AR"] = "Attachment", ["ExtMag_SMG"] = "Attachment", ["ExtMag_SR"] = "Attachment",
+    ["QuickMag_AR"] = "Attachment", ["QuickMag_SMG"] = "Attachment", ["QuickMag_SR"] = "Attachment",
+    ["ExtQuickMag_AR"] = "Attachment", ["ExtQuickMag_SMG"] = "Attachment", ["ExtQuickMag_SR"] = "Attachment",
+    ["VerticalGrip"] = "Attachment", ["HalfGrip"] = "Attachment", ["LightGrip"] = "Attachment",
+    ["ThumbGrip"] = "Attachment", ["TiltedGrip"] = "Attachment", ["Laser"] = "Attachment",
+    ["TacticalStock"] = "Attachment", ["HeavyStock"] = "Attachment",
+    ["CheekPad"] = "Attachment", ["BulletLoops"] = "Attachment",
+
+    ["Frag"] = "Throwable", ["Smoke"] = "Throwable", ["Molotov"] = "Throwable",
+    ["Stun"] = "Throwable", ["GasCan"] = "Throwable",
+}
+
+local loaded, Library = pcall(function()
+    local source = game:HttpGet(LIBRARY_URL)
+    local chunk = loadstring(source)
+
+    if type(chunk) ~= "function" then
+        error("GameSense library compile failed")
+    end
+
+    chunk()
+    return _G.Library
+end)
+
+if not loaded or type(Library) ~= "table" then
+    warn("GameSense UI failed to load:", Library)
+    return
+end
+
+local scriptRunning = true
+
+local window = Library:Window({
+    Name = "Urban Reload",
+    Size = Vector2.new(700, 570),
+    CloseBind = "Insert"
+})
+
+local lootTab = window:CreateTab({
+    Name = "Loot"
+})
+
+local worldTab = window:CreateTab({
+    Name = "World"
+})
+
+local weaponSection = lootTab:Section({
+    Name = "Weapons",
+    Side = "Left",
+    Size = 140
+})
+
+local equipmentSection = lootTab:Section({
+    Name = "Equipment",
+    Side = "Right",
+    Size = 190
+})
+
+local worldSection = worldTab:Section({
+    Name = "World ESP",
+    Side = "Left",
+    Size = 100
+})
+
+local controlSection = lootTab:Section({
+    Name = "Controls",
+    Side = "Left",
+    Size = 100
+})
+
+local function addCategory(section, cat)
+    cat.ui = section:Toggle({
+        Name = cat.label,
+        Flag = "UrbanReload_" .. cat.id,
+        Default = cat.enabled,
+        Callback = function(state)
+            cat.enabled = state
+        end
+    })
+end
+
+local weaponCategories = {
+    FlareGun = true,
+    Sniper = true,
+    AR = true,
+    OtherWeapon = true
+}
+
+local equipmentCategories = {
+    Scope = true,
+    Gear = true,
+    Medical = true,
+    Ammo = true,
+    Attachment = true,
+    Throwable = true
+}
+
+for _, cat in ipairs(CATEGORIES) do
+    if weaponCategories[cat.id] then
+        addCategory(weaponSection, cat)
+    elseif equipmentCategories[cat.id] then
+        addCategory(equipmentSection, cat)
+    elseif cat.id == "Vehicles" or cat.id == "NPC" then
+        addCategory(worldSection, cat)
+    end
+end
+
+local function toggleAll()
+    local anyOff = false
+
+    for _, cat in ipairs(CATEGORIES) do
+        if not cat.enabled then
+            anyOff = true
+            break
+        end
+    end
+
+    for _, cat in ipairs(CATEGORIES) do
+        if cat.ui then
+            cat.ui:Set(anyOff)
+        end
+    end
+end
+
+local visuals = {}
+local npcVisuals = {}
+
+local lastScanAt = 0
+local SCAN_INTERVAL = 0.20
+
+local function worldToScreen(pos)
+    if type(WorldToScreen) == "function" then
+        return WorldToScreen(pos)
+    elseif Camera and Camera.WorldToViewportPoint then
+        local screenPos, onScreen = Camera:WorldToViewportPoint(pos)
+        return Vector2.new(screenPos.X, screenPos.Y), onScreen and screenPos.Z > 0
+    end
+
+    return nil, false
+end
+
+local function computeCenterPos(target)
+    if target:IsA("BasePart") then
+        return target.Position
+    end
+
+    local sumX, sumY, sumZ = 0, 0, 0
+    local count = 0
+
+    for _, part in ipairs(target:GetDescendants()) do
+        if part:IsA("BasePart") then
+            local p = part.Position
+
+            sumX = sumX + p.X
+            sumY = sumY + p.Y
+            sumZ = sumZ + p.Z
+
+            count = count + 1
+        end
+    end
+
+    if count == 0 then
+        return nil
+    end
+
+    return Vector3.new(sumX / count, sumY / count, sumZ / count)
+end
+
+local function createText(name, color)
+    local txt = Drawing.new("Text")
+
+    txt.Visible = false
+    txt.Text = name
+    txt.Color = color
+    txt.Size = 13
+    txt.Center = true
+    txt.Outline = false
+    txt.Transparency = 1
+
+    return txt
+end
+
+local function removeDrawing(obj)
+    if obj then
+        pcall(function()
+            obj.Visible = false
+        end)
+
+        pcall(function()
+            obj:Remove()
+        end)
+    end
+end
+
+local function removeVisual(target)
+    local v = visuals[target]
+
+    if v then
+        removeDrawing(v.label)
+        visuals[target] = nil
+    end
+end
+
+local function removeNPCVisual(target)
+    local v = npcVisuals[target]
+
+    if v then
+        removeDrawing(v.label)
+        npcVisuals[target] = nil
+    end
+end
+
+local function scanWorld()
+    local activeSet = {}
+
+    local lootFolder = workspace:FindFirstChild("Loot")
+
+    if lootFolder then
+        for _, item in ipairs(lootFolder:GetChildren()) do
+            if item:IsA("Model") or item:IsA("BasePart") then
+                local catId = LOOT_CATEGORIES[item.Name]
+                local cat = catId and CATEGORY_MAP[catId]
+
+                if cat and cat.enabled then
+                    activeSet[item] = true
+
+                    local v = visuals[item]
+
+                    if not v then
+                        local pos = computeCenterPos(item)
+
+                        if pos then
+                            visuals[item] = {
+                                label = createText(item.Name, cat.color),
+                                pos = pos,
+                                isVehicle = false,
+                            }
+                        end
+                    else
+                        v.label.Color = cat.color
+                    end
+                end
+            end
+        end
+    end
+
+    local vehCat = CATEGORY_MAP["Vehicles"]
+
+    if vehCat and vehCat.enabled then
+        local vehiclesFolder = workspace:FindFirstChild("Vehicles")
+
+        if vehiclesFolder then
+            for _, veh in ipairs(vehiclesFolder:GetChildren()) do
+                if veh:IsA("Model") or veh:IsA("BasePart") then
+                    activeSet[veh] = true
+
+                    local v = visuals[veh]
+
+                    if not v then
+                        local pos = computeCenterPos(veh)
+
+                        if pos then
+                            visuals[veh] = {
+                                label = createText(veh.Name, vehCat.color),
+                                pos = pos,
+                                isVehicle = true,
+                            }
+                        end
+                    else
+                        v.label.Color = vehCat.color
+                    end
+                end
+            end
+        end
+    end
+
+    for target in pairs(visuals) do
+        if not activeSet[target] or not target.Parent then
+            removeVisual(target)
+        end
+    end
+end
+
+local function isPlayerCharacter(model)
+    for _, player in ipairs(Players:GetPlayers()) do
+        if player.Character == model then
+            return true
+        end
+    end
+
+    return false
+end
+
+local function scanNPCs()
+    local activeNPCs = {}
+    local npcCat = CATEGORY_MAP["NPC"]
+    local liveFolder = workspace:FindFirstChild("Live")
+
+    if not npcCat or not npcCat.enabled or not liveFolder then
+        for model in pairs(npcVisuals) do
+            removeNPCVisual(model)
+        end
+
+        return
+    end
+
+    for _, model in ipairs(liveFolder:GetChildren()) do
+        if model:IsA("Model") and not isPlayerCharacter(model) then
+            local humanoid = model:FindFirstChildOfClass("Humanoid")
+            local root = model:FindFirstChild("HumanoidRootPart")
+
+            if humanoid and root and humanoid.Health > 0 then
+                activeNPCs[model] = true
+
+                local v = npcVisuals[model]
+
+                if not v then
+                    npcVisuals[model] = {
+                        label = createText("", npcCat.color),
+                        root = root,
+                        humanoid = humanoid,
+                    }
+                else
+                    v.root = root
+                    v.humanoid = humanoid
+                end
+            end
+        end
+    end
+
+    for model in pairs(npcVisuals) do
+        if not activeNPCs[model] or not model.Parent then
+            removeNPCVisual(model)
+        end
+    end
+end
+
+local function cleanupESP()
+    for target in pairs(visuals) do
+        removeVisual(target)
+    end
+
+    for model in pairs(npcVisuals) do
+        removeNPCVisual(model)
+    end
+end
+
+controlSection:Button({
+    Name = "Toggle All",
+    Callback = function()
+        toggleAll()
+    end
+})
+
+controlSection:Button({
+    Name = "Unload Script",
+    Callback = function()
+        scriptRunning = false
+        cleanupESP()
+
+        pcall(function()
+            Library:Unload()
+        end)
+    end
+})
+
+print("Urban Reload - GameSense UI loaded!")
+
+while scriptRunning do
+    local now = os.clock()
+
+    if (now - lastScanAt) >= SCAN_INTERVAL then
+        lastScanAt = now
+        scanWorld()
+        scanNPCs()
+    end
+
+    Camera = workspace.CurrentCamera
+
+    for target, v in pairs(visuals) do
+        if not target.Parent then
+            removeVisual(target)
+        else
+            if v.isVehicle then
+                local newPos = computeCenterPos(target)
+
+                if newPos then
+                    v.pos = newPos
+                end
+            end
+
+            local screenPos, onScreen = worldToScreen(v.pos)
+
+            if screenPos and onScreen then
+                v.label.Position = Vector2.new(screenPos.X, screenPos.Y)
+                v.label.Visible = true
+            else
+                v.label.Visible = false
+            end
+        end
+    end
+
+    for model, v in pairs(npcVisuals) do
+        if not model.Parent or not v.root.Parent or not v.humanoid.Parent or v.humanoid.Health <= 0 then
+            removeNPCVisual(model)
+        else
+            local pos = v.root.Position
+            local screenPos, onScreen = worldToScreen(pos)
+
+            if screenPos and onScreen then
+                local distance = 0
+
+                local character = Players.LocalPlayer and Players.LocalPlayer.Character
+                local myRoot = character and character:FindFirstChild("HumanoidRootPart")
+
+                if myRoot then
+                    distance = (myRoot.Position - pos).Magnitude
+                end
+
+                v.label.Text = model.Name .. " [" .. math.floor(distance) .. "m]"
+                v.label.Color = CATEGORY_MAP["NPC"].color
+                v.label.Position = Vector2.new(screenPos.X, screenPos.Y)
+                v.label.Visible = true
+            else
+                v.label.Visible = false
+            end
+        end
+    end
+
+    if task and task.wait then
+        task.wait()
+    else
+        wait()
+    end
+end
+
+cleanupESP()
