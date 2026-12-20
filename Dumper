@@ -1,30 +1,11 @@
-[10:27:30] : ================================
-[10:27:30] : URBAN RELOAD
-[10:27:30] : ACHIEVEMENT DECOMPILER CHECK
-[10:27:30] : ================================
-[10:27:30] : 
-[10:27:30] : ================================
-[10:27:30] : [TARGET] game.ReplicatedStorage.Achievements.Catalogue
-[10:27:30] : [CLASS] ModuleScript
-[10:27:30] : [SUCCESS] true
-[10:27:30] : [TYPE] nil
-[10:27:30] : [ERROR / RESULT] nil
-[10:27:30] : 
-[10:27:30] : ================================
-[10:27:30] : [TARGET] game.ReplicatedStorage.Achievements.Shared
-[10:27:30] : [CLASS] ModuleScript
-[10:27:30] : [SUCCESS] true
-[10:27:30] : [TYPE] nil
-[10:27:30] : [ERROR / RESULT] nil
-[10:27:30] : 
-[10:27:30] : ================================
-[10:27:30] : [TARGET] game.ReplicatedStorage.Achievements.Menu
-[10:27:30] : [CLASS] ModuleScript
-[10:27:32] : [SUCCESS] true
-[10:27:32] : [TYPE] string
-[10:27:32] : [LENGTH] 79396
-[10:27:32] : [SOURCE BEGIN]
-[10:27:32] : -- Decompiled game.ReplicatedStorage.Achievements.Menu
+[10:29:28] : ================================
+[10:29:28] : CATALOGUE REFERENCE SCANNER
+[10:29:28] : ================================
+[10:30:36] : --------------------------------
+[10:30:36] : SCRIPT: game.ReplicatedStorage.Achievements.Menu
+[10:30:36] : MATCHES: Achievements
+[10:30:36] : SOURCE:
+[10:30:36] : -- Decompiled game.ReplicatedStorage.Achievements.Menu
 
 local v_u_1 = game:GetService("GuiService")
 local v_u_2 = game:GetService("TextService")
@@ -1906,8 +1887,8 @@ function v_u_6.render(p_u_425, p426)
     if p_u_425.tab == "tit" then
         v445 = v429.staff and " earned" or " titles"
     else
-        v442 = v436
         v441 = v437
+        v442 = v436
         v445 = " tiers"
     end
     local v446 = p_u_425.modeName == "portrait" and "" or v445
@@ -2602,13 +2583,3 @@ function v_u_6.Close(p608)
     end
 end
 return v_u_6
-[10:27:32] : [SOURCE END]
-[10:27:32] : 
-[10:27:32] : ================================
-[10:27:32] : [TARGET] game.Players.Guide13337.PlayerScripts.AchievementsClient
-[10:27:32] : [CLASS] LocalScript
-[10:27:32] : [SUCCESS] true
-[10:27:32] : [TYPE] nil
-[10:27:32] : [ERROR / RESULT] nil
-[10:27:32] : 
-[10:27:32] : ========== CHECK COMPLETE ==========
