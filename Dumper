@@ -1,2589 +1,442 @@
-[10:17:31] : 
-========== Catalogue ==========
-[10:17:31] : Decompile failed: nil
-[10:17:31] : 
-========== Shared ==========
-[10:17:31] : Decompile failed: nil
-[10:17:31] : 
-========== UI ==========
-[10:17:31] : Decompile failed: nil
-[10:17:31] : 
-========== Menu ==========
-[10:17:32] : -- Decompiled game.ReplicatedStorage.Achievements.Menu
-
-local v_u_1 = game:GetService("GuiService")
-local v_u_2 = game:GetService("TextService")
-local v_u_3 = require(script.Parent:WaitForChild("UI"))
-local v_u_4 = v_u_3.S
-local v_u_5 = v_u_3.rgb
-local v_u_6 = {}
-local v_u_7 = {
-    "combat",
-    "ic_lambo",
-    "goldbar",
-    "ranked",
-    "members",
-    "chest_gold",
-    "rk_gold",
-    "lock"
-}
-local v_u_8 = {
-    "Combat",
-    "Street",
-    "Heists",
-    "Ranked",
-    "Clan",
-    "Collection",
-    "Career",
-    "Secret"
-}
-local v_u_9 = v_u_5(255, 219, 113)
-local v_u_10 = v_u_5(173, 246, 151)
-local v_u_11 = {
-    ["pc"] = {
-        ["panel"] = {
-            150,
-            77,
-            1300,
-            746
-        },
-        ["tabA"] = {
-            26,
-            2,
-            293.9,
-            83
-        },
-        ["tabT"] = {
-            349.9,
-            2,
-            158.5,
-            83
-        },
-        ["summary"] = {
-            930,
-            30.5,
-            282,
-            26
-        },
-        ["sumFont"] = { 20, 16 },
-        ["close"] = {
-            1238,
-            25.5,
-            36,
-            36
-        },
-        ["aside"] = {
-            24,
-            108,
-            225.4,
-            589.8
-        },
-        ["list"] = {
-            265.4,
-            108,
-            556.5,
-            589.8
-        },
-        ["details"] = {
-            837.8,
-            108,
-            438.2,
-            589.8
-        },
-        ["foot"] = {
-            2,
-            711.8,
-            1296,
-            32.2
-        }
-    },
-    ["landscape"] = {
-        ["panel"] = {
-            16.9,
-            3.9,
-            810.2,
-            382.2
-        },
-        ["tabA"] = {
-            22,
-            2,
-            199.7,
-            43
-        },
-        ["tabT"] = {
-            251.7,
-            2,
-            119.6,
-            43
-        },
-        ["summary"] = {
-            532.3,
-            14.4,
-            194,
-            18.2
-        },
-        ["sumFont"] = { 14, 14 },
-        ["close"] = {
-            752.2,
-            5.5,
-            36,
-            36
-        },
-        ["aside"] = {
-            12,
-            52,
-            786.2,
-            40
-        },
-        ["list"] = {
-            12,
-            97,
-            454.9,
-            259.6
-        },
-        ["details"] = {
-            475.9,
-            97,
-            322.3,
-            259.6
-        },
-        ["foot"] = {
-            2,
-            362.5,
-            806.2,
-            17.6
-        }
-    },
-    ["portrait"] = {
-        ["panel"] = {
-            7,
-            9,
-            376,
-            826
-        },
-        ["tabA"] = {
-            10,
-            2,
-            136,
-            52
-        },
-        ["tabT"] = {
-            150,
-            2,
-            80,
-            52
-        },
-        ["summary"] = {
-            252,
-            20.2,
-            70,
-            15.6
-        },
-        ["sumFont"] = { 15, 14 },
-        ["close"] = {
-            328,
-            8.5,
-            36,
-            36
-        },
-        ["aside"] = {
-            12,
-            65,
-            352,
-            50
-        },
-        ["list"] = {
-            12,
-            118,
-            352,
-            668
-        },
-        ["details"] = {
-            12,
-            65,
-            352,
-            713.7
-        },
-        ["foot"] = {
-            2,
-            788,
-            372,
-            34
-        }
-    }
-}
-function v_u_6.ModeOf(p12)
-    return p12.X < p12.Y and "portrait" or (p12.Y < 520 and "landscape" or "pc")
-end
-local v_u_13 = Vector2.new(10000, 10000)
-local function v_u_24(p_u_14, p_u_15, p16)
-    -- upvalues: (copy) v_u_3, (copy) v_u_2, (copy) v_u_13
-    local v17 = p16 == true and "serif" or p16
-    local v_u_18 = v17 == "serif" and true or v17 == "num"
-    local v_u_19 = v17 == "serif" and v_u_3.FONT_K.serif or (v17 == "num" and v_u_3.FONT_K.num or v_u_3.FONT_K.sans)
-    local function v20()
-        -- upvalues: (ref) v_u_2, (copy) p_u_14, (copy) p_u_15, (copy) v_u_19, (copy) v_u_18, (ref) v_u_13
-        return v_u_2:GetTextSize(p_u_14, p_u_15 * v_u_19, v_u_18 and Enum.Font.Merriweather or Enum.Font.BuilderSansBold, v_u_13).X
-    end
-    local v21, v22 = pcall(v20)
-    if v21 then
-        local v23 = v_u_18 and v22 * 1.08
-        if v23 then
-            v22 = v23
-        elseif not v22 then
-            goto l13
-        end
-        ::l16::
-        return v22
-    else
-        ::l13::
-        v22 = #p_u_14 * p_u_15 * v_u_19 * 0.55
-        goto l16
-    end
-end
-local function v_u_42(p25, p26)
-    -- upvalues: (copy) v_u_4
-    local v27 = p25.g[p26.id]
-    local v28 = tonumber(v27) or 0
-    local v29 = p25.k[p26.id]
-    local v30 = tonumber(v29) or 0
-    local v31 = #p26.steps
-    local v32 = v30 < v28
-    local v33 = v32 and v30 + 1
-    if not v33 then
-        local v34 = v28 + 1
-        v33 = math.min(v34, v31)
-    end
-    local v35
-    if v31 <= v28 then
-        v35 = not v32
-    else
-        v35 = false
-    end
-    if not v35 then
-        v31 = v33
-    end
-    local v36 = p25.v[p26.id] or (p26.secret and (v28 > 0 and 1 or 0) or 0)
-    local v37 = p25.all
-    if v37 then
-        v37 = p25.all[p26.id]
-    end
-    local v38 = v_u_4.TargetOf(p26, v31, v37)
-    local v39 = {
-        ["g"] = v28,
-        ["k"] = v30,
-        ["claim"] = v32,
-        ["maxed"] = v35,
-        ["tier"] = v31,
-        ["step"] = p26.steps[v31],
-        ["value"] = v36,
-        ["target"] = v38
-    }
-    local v40
-    if v38 > 0 then
-        local v41 = v36 / v38
-        v40 = math.clamp(v41, 0, 1) or 0
-    else
-        v40 = 0
-    end
-    v39.frac = v40
-    v39.done = v38 <= v36
-    return v39
-end
-v_u_6.View = v_u_42
-local function v_u_53(p43, p44, p45, p46, p47)
-    -- upvalues: (copy) v_u_3
-    local v48 = p45[3] * p46
-    local v49 = p46 > 0 and (p45[4] or 0) or 0
-    local v50 = math.max(v48, v49)
-    local v51 = p43:box(p44, {
-        p45[1],
-        p45[2],
-        v50,
-        p45[4]
-    }, Color3.new(1, 1, 1), p46 > 0 and 0 or 1)
-    v51.ZIndex = p44.ZIndex + 1
-    p43:corner(v51, p45[4] / 2)
-    v_u_3.grad(v51, v_u_3.RarityGrad(p47 or "legendary"), 90)
-    if p46 > 0 then
-        local v52 = p43:box(v51, {
-            0,
-            0,
-            v50,
-            p45[4] * 0.5
-        }, Color3.new(1, 1, 1), 0.78)
-        v52.ZIndex = v51.ZIndex + 1
-        p43:corner(v52, p45[4] / 4)
-    end
-    return v51
-end
-local function v_u_62(p54, p55, p56, p57, p58, p59, p60)
-    local v61 = p54:hbutton(p55, p56, "metal", p57, p58, p59)
-    if p60 then
-        p54:icon(v61, {
-            (p56[3] - p56[4] * 0.5) / 2,
-            p56[4] * 0.25,
-            p56[4] * 0.5,
-            p56[4] * 0.5
-        }, p60)
-    end
-    return v61
-end
-local function v_u_72(p63, p64, p65, p66, p67)
-    -- upvalues: (copy) v_u_4
-    local v68 = p66.steps
-    local v69 = #p66.steps
-    local v70 = v68[math.clamp(p67, 1, v69)]
-    local v71 = p63:n("ImageLabel", p64, p65, {
-        ["ScaleType"] = Enum.ScaleType.Fit
-    })
-    v_u_4.Apply(v71, v70.art, "thumb")
-    return v71
-end
-local v_u_73 = {
-    ["pc"] = {},
-    ["landscape"] = {},
-    ["portrait"] = {}
-}
-local function v_u_80(p74, p75, p76)
-    -- upvalues: (copy) v_u_73, (copy) v_u_24
-    local v77 = p74.m.rowH
-    if p74.modeName == "pc" then
-        if p75.hidden then
-            return v77 * 108 / 97.6
-        end
-        if p75.secret then
-            return v77 * 135 / 97.6
-        end
-    end
-    if p75.hidden then
-        return v77
-    end
-    local v78
-    if p75.hidden then
-        v78 = 1
-    else
-        local v79 = v_u_73[p74.modeName] or v_u_73.pc
-        v78 = p76 - v79.rightM - v79.rightW - v79.gap - v79.ix < v_u_24(p75.desc or "", v79.hintS) and 2 or 1
-    end
-    return v77 + (v78 == 2 and ((v_u_73[p74.modeName] or v_u_73.pc).hintH or 0) or 0)
-end
-local function v_u_142(p_u_81, p82, p83, p_u_84, p85)
-    -- upvalues: (copy) v_u_73, (copy) v_u_3, (copy) v_u_5, (copy) v_u_42, (copy) v_u_72, (copy) v_u_24, (copy) v_u_10, (copy) v_u_4, (copy) v_u_53
-    local v86 = p_u_81.sc
-    local v87 = p_u_81.state
-    local v88 = v_u_73[p_u_81.modeName] or v_u_73.pc
-    local v89 = v88.nameS / 20
-    local v90 = p83[3]
-    local v91 = p83[4]
-    local v92 = v86:n("ImageButton", p82, p83, {
-        ["Name"] = p_u_84.id
-    })
-    v86:hpanel(v92, {
-        0,
-        0,
-        v90,
-        v91
-    }, p85 and v_u_3.House.rowOn or v_u_3.House.row, 90, 5, p85 and 2 or 1.5, nil, p85 and 0 or 0.86, p85 and v_u_5(255, 215, 94) or nil).ZIndex = v92.ZIndex
-    local v93 = p_u_84.hidden
-    local v94
-    if v93 then
-        v94 = nil
-    else
-        v94 = v_u_42(v87, p_u_84) or nil
-    end
-    local v95 = v86:box(v92, {
-        0,
-        4 * v89,
-        4 * v89,
-        v91 - 8 * v89
-    }, Color3.new(1, 1, 1), 0)
-    v86:corner(v95, 2)
-    if v93 then
-        v_u_3.grad(v95, v_u_3.RarityGrad("common"), 90)
-    else
-        local v96 = v_u_3.grad
-        local v97 = v_u_3.RarityGrad
-        local v98 = v94.maxed
-        local v99 = v94.tier
-        local v100 = p_u_84.secret
-        v96(v95, v97(v98 and "uncommon" or v_u_3.RarityKey[v100 and 5 or math.clamp(v99 or 1, 1, 4)]), 90)
-    end
-    local v101 = v88.bs
-    if v93 then
-        local v102 = v101 * 68 / 76
-        local v103 = v101 / 76
-        v86:icon(v86:hpanel(v92, {
-            v88.bx + (v101 - v102) / 2,
-            (v91 - v102) / 2,
-            v102,
-            v102
-        }, v_u_3.House.tab, 90, v102 / 2, 1.5, 1.5, 0.82), {
-            22 * v103,
-            18 * v103,
-            24 * v103,
-            30 * v103
-        }, "lock", v_u_5(225, 215, 190))
-        v86:icon(v92, {
-            v90 - 33 * v89,
-            (v91 - 17 * v89) / 2,
-            14 * v89,
-            17 * v89
-        }, "lock", v_u_5(200, 190, 165))
-    else
-        v_u_72(v86, v92, {
-            v88.bx,
-            (v91 - v101) / 2,
-            v101,
-            v101
-        }, p_u_84, v94.tier)
-    end
-    local v104 = v90 - v88.rightM - v88.rightW
-    local v105
-    if p_u_84.hidden then
-        v105 = 1
-    else
-        local v106 = v_u_73[p_u_81.modeName] or v_u_73.pc
-        v105 = v90 - v106.rightM - v106.rightW - v106.gap - v106.ix < v_u_24(p_u_84.desc or "", v106.hintS) and 2 or 1
-    end
-    local v107 = v93 and v88.hintDy + v88.hintH or v88.infoH + (v105 - 1) * v88.hintH
-    local v108 = v88.ix
-    local v109 = (v91 - v107) / 2
-    local v110 = v104 - v108 - v88.gap
-    local v111 = v107 - v88.infoH
-    local v112, v113
-    if v93 then
-        v112 = v_u_5(255, 220, 145)
-        v113 = "HIDDEN"
-    elseif p_u_84.secret then
-        v113 = v94.claim and "FOUND" or "\226\156\147 FOUND"
-        v112 = v94.claim and v_u_5(255, 215, 94) or v_u_10
-    elseif v94.claim then
-        v113 = v_u_4.TierNames[v94.k + 1] .. " REACHED"
-        v112 = v_u_5(255, 215, 94)
-    elseif v94.maxed then
-        v112 = v_u_10
-        v113 = "\226\156\147 MAXED"
-    else
-        v113 = "NEXT: " .. v_u_4.TierNames[v94.tier]
-        local v114 = v94.tier
-        v112 = v_u_3.RarityGrad(v_u_3.RarityKey[p_u_84.secret and 5 or math.clamp(v114 or 1, 1, 4)])[1][2]:Lerp(Color3.new(1, 1, 1), 0.32)
-    end
-    local v115 = {}
-    local v116 = v110 - (v_u_24(v113, v88.rankS) + 6 * v89)
-    __set_list(v115, 1, {v108, v109, math.max(20, v116), v88.nameH})
-    v86:text(v92, v115, v93 and "???" or p_u_84.name, v88.nameS, 900, v_u_5(240, 238, 232), {
-        ["stroke"] = { 1.8 * v89, Color3.new(0, 0, 0) }
-    })
-    v86:text(v92, {
-        v108,
-        v109 + v88.rankDy,
-        v110,
-        v88.rankH
-    }, v113, v88.rankS, 900, v112, {
-        ["stroke"] = { 1.2 * v89, Color3.new(0, 0, 0) }
-    })
-    local v117 = v86:text(v92, {
-        v108,
-        v109 + v88.hintDy,
-        v110,
-        v105 == 2 and v88.hintH * 2.5 or v88.hintH
-    }, v93 and "Keep playing to find it" or p_u_84.desc, v88.hintS, 630, v_u_5(205, 205, 210), {
-        ["trunc"] = v105 == 1
-    })
-    if v105 == 2 then
-        v117.TextWrapped = true
-        v117.TextYAlignment = Enum.TextYAlignment.Top
-        v117.LineHeight = 0.85
-    end
-    if p_u_84.secret then
-        if not v93 then
-            v86:text(v92, {
-                v108,
-                v109 + v88.progDy + v111,
-                v110,
-                v88.progH
-            }, "Found", v88.countS, 760, v_u_5(242, 238, 229), {
-                ["stroke"] = { 1.2 * v89, Color3.new(0, 0, 0) }
-            })
-            local v118 = {}
-            local v119 = v109 + v88.meterDy + v111
-            local v120 = v110 - v_u_24("Found", v88.countS, "num") - 14 * v89
-            __set_list(v118, 1, {v108, v119, math.max(20, v120), v88.meterH})
-            v_u_53(v86, v86:hpanel(v92, v118, v_u_3.House.track, 90, v118[4] / 2, 1, 1.2, 0.88), {
-                0,
-                0,
-                v118[3],
-                v118[4]
-            }, 1, "uncommon")
-        end
-    else
-        local v121 = v_u_4.Progress
-        local v122 = v94.value
-        local v123 = v94.tier
-        local v124 = v87.all
-        if v124 then
-            v124 = v87.all[p_u_84.id]
-        end
-        local v125 = v121(p_u_84, v122, v123, v124)
-        local v126 = v_u_24(v125, v88.countS, "num") + 2
-        v86:text(v92, {
-            v108,
-            v109 + v88.progDy + v111,
-            v110,
-            v88.progH
-        }, v125, v88.countS, 760, v_u_5(242, 238, 229), {
-            ["stroke"] = { 1.2 * v89, Color3.new(0, 0, 0) }
-        })
-        local v127 = {}
-        local v128 = v109 + v88.meterDy + v111
-        local v129 = v110 - v126 - 12 * v89
-        __set_list(v127, 1, {v108, v128, math.max(20, v129), v88.meterH})
-        local v130 = v86:hpanel(v92, v127, v_u_3.House.track, 90, v127[4] / 2, 1, 1.2, 0.88)
-        local v131 = v_u_53
-        local v132 = {
-            0,
-            0,
-            v127[3],
-            v127[4]
-        }
-        local v133 = v94.frac
-        local v134 = v94.claim or (v94.maxed or v94.done)
-        local v135 = v94.tier
-        v131(v86, v130, v132, v133, v134 and "uncommon" or v_u_3.RarityKey[math.clamp(v135 or 1, 1, 4)])
-    end
-    if not v93 then
-        local v136 = v94.step
-        local v137 = v90 - v88.rightM
-        local v138 = v88.rightW - 4
-        local v139 = v94.claim and (v91 - v88.claimDy - v88.claimH) / 2 or (v91 - v88.blockH) / 2
-        v86:text(v92, {
-            v137 - v138,
-            v139,
-            v138,
-            v88.cashH
-        }, v_u_4.Cash(v136.cash), v88.cashS, 900, v_u_5(161, 239, 139), {
-            ["stroke"] = { 1.3 * v89, Color3.new(0, 0, 0) }
-        })
-        v86:text(v92, {
-            v137 - v138,
-            v139 + v88.xpDy,
-            v138,
-            v88.xpH
-        }, v_u_4.Comma(v136.xp) .. " XP", v88.xpS, 800, v_u_5(171, 219, 255), {
-            ["stroke"] = { 1.2 * v89, Color3.new(0, 0, 0) }
-        })
-        if v94.claim then
-            local v140 = {
-                v137 - v88.claimW,
-                v139 + v88.claimDy,
-                v88.claimW,
-                v88.claimH
-            }
-            local v141 = v88.claimS
-            v86:hbutton(v92, v140, "equip", "CLAIM", v141, function()
-                -- upvalues: (copy) p_u_81, (copy) p_u_84
-                p_u_81.api.claim(p_u_84.id)
-            end, {
-                ["strokePx"] = v141 >= 18 and 2.4 or 1.8
-            })
-        end
-    end
-    v92.Activated:Connect(function()
-        -- upvalues: (copy) p_u_81, (copy) p_u_84
-        p_u_81:select(p_u_84.id, true)
-    end)
-    return v92
-end
-local function v_u_164(p143, p144, p145, p146, p147, p148)
-    -- upvalues: (copy) v_u_4, (copy) v_u_3, (copy) v_u_24
-    local v149 = p143.sc
-    local v150 = p146.staff and "STAFF" or (p146.secret and "SECRET \194\183 " .. (p146.steps[1].equipped == "static" and "UNIQUE" or "ANIMATED") or v_u_4.Rarities[p147]:upper() .. " \194\183 " .. v_u_4.TierNames[p147])
-    local v151
-    if p146.secret or p146.staff then
-        local v152 = p146.accent
-        if type(v152) == "string" and #p146.accent >= 6 then
-            local v153 = Color3.fromHex
-            local v154 = p146.accent
-            local v155
-            v155, v151 = pcall(v153, v154)
-            if not v155 then
-                v151 = nil
-            end
-        else
-            v151 = nil
-        end
-    else
-        v151 = nil
-    end
-    local v156 = v151 or v_u_3.RarityGrad(v_u_3.RarityKey[p146.secret and 5 or math.clamp(p147 or 1, 1, 4)])[1][2]:Lerp(Color3.new(1, 1, 1), 0.32)
-    v149:text(p144, p145, v150, p148, 900, v156, {})
-    local v157 = v_u_24(v150, p148) + 18
-    local v158 = 67 * (p145[3] / 287.8)
-    for v159 = -1, 1, 2 do
-        local v160 = v159 < 0 and p145[1] + p145[3] / 2 - v157 / 2 - v158 or p145[1] + p145[3] / 2 + v157 / 2
-        local v161 = v149:box(p144, {
-            v160,
-            p145[2] + p145[4] / 2,
-            v158,
-            1
-        }, v156, 0)
-        v_u_3.grad(v161, v159 < 0 and ({
-            { 0, v156, 1 },
-            { 1, v156, 0 }
-        } or {
-            { 0, v156, 0 },
-            { 1, v156, 1 }
-        }) or {
-            { 0, v156, 0 },
-            { 1, v156, 1 }
-        }, 0)
-        local v162 = p145[4] * 0.34
-        local v163 = math.max(4, v162)
-        v149:box(p144, {
-            v159 < 0 and v160 + v158 - v163 / 2 or v160 - v163 / 2,
-            p145[2] + p145[4] / 2 - v163 / 2,
-            v163,
-            v163
-        }, v156, 0).Rotation = 45
-    end
-end
-local function v_u_186(p_u_165, p166, p167, p_u_168, p_u_169, p170, p171, p172, p173, p174)
-    -- upvalues: (copy) v_u_5, (copy) v_u_3, (copy) v_u_164, (copy) v_u_9
-    local v175 = p_u_165.sc
-    local v176 = v175:box(p166, p167, v_u_5(11, 11, 16), 0)
-    local v177
-    if p_u_168.secret or p_u_168.staff then
-        local v178 = p_u_168.accent
-        if type(v178) == "string" and #p_u_168.accent >= 6 then
-            local v179 = Color3.fromHex
-            local v180 = p_u_168.accent
-            local v181
-            v181, v177 = pcall(v179, v180)
-            if not v181 then
-                v177 = nil
-            end
-        else
-            v177 = nil
-        end
-    else
-        v177 = nil
-    end
-    v175:n("ImageLabel", v176, {
-        p167[3] * 0.1,
-        -p167[4] * 0.15,
-        p167[3] * 0.8,
-        p167[4] * 1.3
-    }, {
-        ["Image"] = v_u_3.GLOW,
-        ["ImageColor3"] = v177 and v177:Lerp(Color3.new(0, 0, 0), 0.55) or v_u_5(75, 66, 45)
-    }).ZIndex = v176.ZIndex
-    v_u_164(p_u_165, v176, p171, p_u_168, p_u_169, p172)
-    local v182 = p_u_168.steps[p_u_169]
-    local v183 = p170 * 224 / 1024
-    local v184
-    if p_u_168.secret then
-        v184 = p_u_165.secretFx[p_u_168.id] or nil
-    else
-        v184 = nil
-    end
-    v_u_3.Plate(v175, v176, {
-        (p167[3] - p170) / 2,
-        p171[2] + p171[4] + (p173[2] - p171[2] - p171[4] - v183) / 2,
-        p170,
-        v183
-    }, {
-        ["art"] = v182.art,
-        ["equipped"] = v182.equipped,
-        ["fx"] = v184
-    }, function()
-        -- upvalues: (copy) p_u_165
-        return p_u_165.open
-    end)
-    if p_u_168.staff then
-        v175:text(v176, p173, "URBAN RELOAD", p174, 770, v177, {})
-        return v176
-    end
-    local v185 = v175:n("TextButton", v176, p173, {})
-    v175:icon(v185, {
-        0,
-        (p173[4] - 13 * p174 / 14) / 2,
-        13 * p174 / 14,
-        13 * p174 / 14
-    }, "play", v_u_9)
-    v175:text(v185, {
-        17 * p174 / 14,
-        0,
-        p173[3] - 17 * p174 / 14,
-        p173[4]
-    }, "Preview unlock", p174, 770, v_u_5(236, 233, 225))
-    v185.Activated:Connect(function()
-        -- upvalues: (copy) p_u_165, (copy) p_u_168, (copy) p_u_169
-        p_u_165.api.preview(p_u_168, p_u_169)
-    end)
-    return v176
-end
-local function v_u_207(p187, p188, p189, _, p190, p191, p192)
-    -- upvalues: (copy) v_u_5, (copy) v_u_4, (copy) v_u_24, (copy) v_u_3
-    local v193 = p187.sc
-    local v194 = p190.step
-    local v195 = p190.claim and "REWARDS READY" or (p190.maxed and "CLAIMED" or "REWARDS")
-    if not p192 then
-        v193:text(p188, {
-            p189[1],
-            p189[2] + 4 * p191,
-            p189[3],
-            15.6 * p191
-        }, v195, 12 * p191, 900, v_u_5(217, 198, 158))
-    end
-    local v196 = p192 and p189[2] or p189[2] + 31.6 * p191
-    local v197 = p192 and 0.68 or 1
-    v193:icon(p188, {
-        p189[1],
-        v196,
-        37 * p191 * v197,
-        32 * p191 * v197
-    }, "ic_cashicon")
-    v193:text(p188, {
-        p189[1] + 43 * p191 * v197,
-        v196 + 3.7 * p191 * v197,
-        p189[3] / 2,
-        24.7 * p191 * v197
-    }, v_u_4.Cash(v194.cash), 19 * p191 * v197, 900, v_u_5(149, 238, 130), {
-        ["stroke"] = { 1.6 * p191, Color3.new(0, 0, 0) }
-    })
-    local v198 = v_u_4.Comma(v194.xp) .. " XP"
-    local v199 = v_u_24(v198, 19 * v197, "serif") * p191
-    v193:text(p188, {
-        p189[1] + p189[3] / 2,
-        v196 + 3.7 * p191 * v197,
-        p189[3] / 2,
-        24.7 * p191 * v197
-    }, v198, 19 * p191 * v197, 900, v_u_5(148, 211, 255), {
-        ["stroke"] = { 1.6 * p191, Color3.new(0, 0, 0) }
-    })
-    if not p192 then
-        v193:n("ImageLabel", p188, {
-            p189[1] + p189[3] - v199 - 6 * p191 - 38.5 * p191,
-            v196 + 4.5 * p191,
-            38.5 * p191,
-            23 * p191
-        }, {
-            ["Image"] = v_u_3.XP_BADGE,
-            ["ImageRectOffset"] = Vector2.new(11, 10),
-            ["ImageRectSize"] = Vector2.new(154, 92),
-            ["ScaleType"] = Enum.ScaleType.Fit
-        })
-    end
-    local v200 = p192 and p189[2] + 24 * p191 or p189[2] + 75.6 * p191
-    local v201 = {}
-    if v194.legendary > 0 then
-        local v202 = { "ca_w_native_hd", v194.legendary .. " Legendary Case" .. (v194.legendary > 1 and "s" or "") }
-        table.insert(v201, v202)
-    end
-    if v194.mythic > 0 then
-        local v203 = { "ca_e_native_hd", v194.mythic .. " Mythic Crate" .. (v194.mythic > 1 and "s" or "") }
-        table.insert(v201, v203)
-    end
-    local v204 = p189[1]
-    for _, v205 in v201 do
-        v193:icon(p188, {
-            v204,
-            v200,
-            42 * p191 * v197,
-            26 * p191 * v197
-        }, v205[1])
-        local v206 = v_u_24(v205[2], 14 * v197) * p191 + 8
-        v193:text(p188, {
-            v204 + 47 * p191 * v197,
-            v200,
-            v206,
-            26 * p191 * v197
-        }, v205[2], 14 * p191 * v197, 820, v_u_5(255, 218, 139), {
-            ["stroke"] = { 1.2 * p191, Color3.new(0, 0, 0) }
-        })
-        v204 = v204 + (47 * p191 * v197 + v206 + 14 * p191)
-    end
-end
-local function v_u_227(p_u_208, p209, p210, p211, p212, p213, p214)
-    -- upvalues: (copy) v_u_3, (copy) v_u_5, (copy) v_u_4
-    local v215 = p_u_208.sc
-    local v216 = (p210[3] - 23.700000000000003 * p213) / 4
-    local v217 = 7.9 * p213
-    for v_u_218 = 1, 4 do
-        local v219 = v_u_218 <= p212.g
-        local v220 = v_u_218 == p_u_208.tierSel
-        local v221 = v215:n("ImageButton", p209, {
-            p210[1] + (v_u_218 - 1) * (v216 + v217),
-            p210[2],
-            v216,
-            p210[4]
-        }, {})
-        v215:hpanel(v221, {
-            0,
-            0,
-            v216,
-            p210[4]
-        }, v220 and v_u_3.House.rowOn or v_u_3.House.row, 90, 5, v220 and 2 or 1.2, nil, v220 and 0 or 0.86, v220 and v_u_5(255, 215, 94) or nil)
-        local v222 = (v219 and "\226\156\147 " or "") .. v_u_4.TierNames[v_u_218]
-        local _ = v_u_3.TierText[v_u_218]
-        local v223 = p211.steps[v_u_218].target
-        local v224 = tostring(v223)
-        local v225 = p211.steps[v_u_218].target
-        if type(v225) == "number" then
-            v224 = v_u_4.Comma(p211.steps[v_u_218].target)
-        end
-        if p211.kind == "km" then
-            v224 = v224 .. " km"
-        elseif p211.kind == "hours" then
-            v224 = v224 .. " h"
-        elseif p211.kind == "money" then
-            v224 = "$" .. v224
-        end
-        local v226 = v_u_3.RarityGrad(v_u_3.RarityKey[p211.secret and 5 or math.clamp(v_u_218 or 1, 1, 4)])[1][2]:Lerp(Color3.new(1, 1, 1), 0.32)
-        if p214 then
-            v215:text(v221, {
-                4,
-                0,
-                v216 * 0.38,
-                p210[4]
-            }, v222, 12 * p213, 900, v226, {
-                ["stroke"] = { 1.2 * p213, Color3.new(0, 0, 0) }
-            })
-            v215:text(v221, {
-                v216 * 0.42 + 4,
-                0,
-                v216 * 0.58 - 6,
-                p210[4]
-            }, v224, 10 * p213, 650, v220 and Color3.new(1, 1, 1) or v_u_5(190, 189, 195), {})
-        else
-            v215:text(v221, {
-                0,
-                9 * p213,
-                v216,
-                24 * p213
-            }, v222, 19 * p213, 900, v226, {
-                ["stroke"] = { 1.6 * p213, Color3.new(0, 0, 0) }
-            })
-            v215:text(v221, {
-                0,
-                36 * p213,
-                v216,
-                16.8 * p213
-            }, v224, 14 * p213, 650, v220 and Color3.new(1, 1, 1) or v_u_5(190, 189, 195), {})
-        end
-        v221.Activated:Connect(function()
-            -- upvalues: (copy) p_u_208, (copy) v_u_218
-            p_u_208.tierSel = v_u_218
-            p_u_208:render()
-        end)
-    end
-end
-local function v_u_273(p_u_228, p229, p230, p_u_231)
-    -- upvalues: (copy) v_u_42, (copy) v_u_4, (copy) v_u_3, (copy) v_u_5, (copy) v_u_186, (copy) v_u_227, (copy) v_u_207, (copy) v_u_24, (copy) v_u_53
-    local v232 = p_u_228.sc
-    local v233 = p_u_228.state
-    local v234 = v_u_42(v233, p_u_231)
-    if p_u_228.tierFor ~= p_u_231.id then
-        p_u_228.tierSel = nil
-        p_u_228.tierFor = p_u_231.id
-    end
-    local v235 = p_u_228.tierSel or v234.tier
-    local v236 = #p_u_231.steps
-    p_u_228.tierSel = math.clamp(v235, 1, v236)
-    if p_u_231.secret then
-        p_u_228.tierSel = 1
-    end
-    local v237 = v_u_42(v233, p_u_231)
-    local v238 = p_u_228.tierSel
-    local v239 = p_u_231.steps[v238]
-    v237.tier = v238
-    v237.step = v239
-    local v240 = v_u_4.TargetOf
-    local v241 = v233.all
-    if v241 then
-        v241 = v233.all[p_u_231.id]
-    end
-    v237.target = v240(p_u_231, v238, v241)
-    local v242
-    if v237.target > 0 then
-        local v243 = v237.value / v237.target
-        v242 = math.clamp(v243, 0, 1) or 0
-    else
-        v242 = 0
-    end
-    v237.frac = v242
-    local v244 = v234.claim
-    if v244 then
-        v244 = v238 == v234.k + 1
-    end
-    v237.claim = v244
-    local v245 = v238 <= v234.g and not v237.claim
-    if v245 then
-        v245 = v238 <= v234.k
-    end
-    v237.maxed = v245
-    local v246 = v232:hpanel(p229, p230, v_u_3.House.panel, 120, 6, 1.5, nil, 0.25, v_u_5(201, 161, 60))
-    v246.ClipsDescendants = true
-    local v247 = p230[3]
-    if p_u_228.m.compact then
-        local v248 = v247 / 322.3
-        v_u_186(p_u_228, v246, {
-            1,
-            1,
-            v247 - 2,
-            83 * v248
-        }, p_u_231, v238, 262.7 * v248 * 0.84, {
-            6 * v248,
-            5 * v248,
-            140 * v248,
-            13 * v248
-        }, 10 * v248, {
-            212.5 * v248,
-            64.8 * v248,
-            103.9 * v248,
-            15.2 * v248
-        }, 11 * v248)
-        v232:text(v246, {
-            10 * v248,
-            90 * v248,
-            300.3 * v248,
-            17.2 * v248
-        }, p_u_231.desc, 13 * v248, 690, v_u_5(234, 232, 230), {})
-        if not p_u_231.secret then
-            v_u_227(p_u_228, v246, {
-                10 * v248,
-                113.2 * v248,
-                302.3 * v248,
-                25 * v248
-            }, p_u_231, v234, v248, true)
-        end
-        v_u_207(p_u_228, v246, {
-            10 * v248,
-            145.2 * v248,
-            302.3 * v248,
-            17 * v248
-        }, p_u_231, v237, v248, true)
-        if v237.claim then
-            local v249 = {
-                10 * v248,
-                190.2 * v248,
-                302.3 * v248,
-                32 * v248
-            }
-            local v250 = 16 * v248
-            v232:hbutton(v246, v249, "equip", "CLAIM", v250, function()
-                -- upvalues: (copy) p_u_228, (copy) p_u_231
-                p_u_228.api.claim(p_u_231.id)
-            end, {
-                ["strokePx"] = v250 >= 18 and 2.4 or 1.8
-            })
-        end
-        return v246
-    end
-    local v251 = v247 / 438.2
-    if p_u_228.m.page then
-        local v252 = v247 / 352
-        local v253 = p230[4] - 713.7 * v252
-        v_u_186(p_u_228, v246, {
-            1,
-            1,
-            v247 - 2,
-            285 * v252
-        }, p_u_231, v238, 375 * v251, {
-            32.1 * v252,
-            13 * v252,
-            287.8 * v252,
-            16.9 * v252
-        }, 13 * v252, {
-            116.5 * v252,
-            256.2 * v252,
-            119.1 * v252,
-            16.8 * v252
-        }, 14 * v252)
-        v232:icon(v232:hbutton(v246, {
-            8 * v252,
-            7 * v252,
-            34 * v252,
-            34 * v252
-        }, "metal", nil, 16, function()
-            -- upvalues: (copy) p_u_228
-            p_u_228.page = nil
-            p_u_228:render()
-        end), {
-            9 * v252,
-            7 * v252,
-            16 * v252,
-            20 * v252
-        }, "left")
-        v232:box(v246, {
-            0,
-            285 * v252,
-            v247,
-            1
-        }, Color3.new(1, 1, 1), 0.88).ZIndex = v246.ZIndex + 1
-        v232:text(v246, {
-            17 * v252,
-            340.8 * v252,
-            318 * v252,
-            22.4 * v252
-        }, p_u_231.desc, 17 * v252, 690, v_u_5(234, 232, 230), {})
-        if not p_u_231.secret then
-            local v254 = v_u_4.Progress
-            local v255 = v237.value
-            local v256 = v233.all
-            if v256 then
-                v256 = v233.all[p_u_231.id]
-            end
-            local v257 = v254(p_u_231, v255, v238, v256)
-            v232:text(v246, {
-                17 * v252,
-                376.2 * v252,
-                318 * v252,
-                17.2 * v252
-            }, v257, 13 * v252, 760, v_u_5(242, 238, 229), {
-                ["stroke"] = { 1.2 * v252, Color3.new(0, 0, 0) }
-            })
-            local v258 = v_u_24(v257, 13, "num") * v252 + 10 * v252
-            local v259 = {
-                17 * v252,
-                379.3 * v252,
-                318 * v252 - v258,
-                11 * v252
-            }
-            v_u_53(v232, v232:hpanel(v246, v259, v_u_3.House.track, 90, v259[4] / 2, 1, 1.2, 0.88), {
-                0,
-                0,
-                318 * v252 - v258,
-                11 * v252
-            }, v237.frac, v237.frac >= 1 and "uncommon" or v_u_3.RarityKey[math.clamp(v238 or 1, 1, 4)])
-            v_u_227(p_u_228, v246, {
-                17 * v252,
-                448.1 * v252,
-                318 * v252,
-                55.4 * v252
-            }, p_u_231, v234, v251, false)
-        end
-        v_u_207(p_u_228, v246, {
-            17 * v252,
-            560.3 * v252 + v253 - 4 * v251,
-            318 * v252,
-            100 * v252
-        }, p_u_231, v237, v251, false)
-        if v237.claim then
-            local v260 = {
-                17 * v252,
-                650.7 * v252 + v253,
-                318 * v252,
-                48 * v252
-            }
-            local v261 = 16 * v252
-            v232:hbutton(v246, v260, "equip", "CLAIM", v261, function()
-                -- upvalues: (copy) p_u_228, (copy) p_u_231
-                p_u_228.api.claim(p_u_231.id)
-            end, {
-                ["strokePx"] = v261 >= 18 and 2.4 or 1.8
-            })
-        end
-        return v246
-    end
-    local v262 = 1
-    if p_u_231.secret then
-        v262 = v262 * 1.4506802721088436
-    end
-    v_u_186(p_u_228, v246, {
-        1,
-        1,
-        v247 - 2,
-        235.2 * v251 * v262
-    }, p_u_231, v238, 375 * v251, {
-        74.2 * v251,
-        18 * v251 * v262,
-        287.8 * v251,
-        16.9 * v251
-    }, 13 * v251, {
-        158.5 * v251,
-        203.4 * v251 * v262,
-        119.1 * v251,
-        16.8 * v251
-    }, 14 * v251)
-    if p_u_228.m.page then
-        v232:icon(v232:hbutton(v246, {
-            8,
-            8,
-            34 * v251,
-            34 * v251
-        }, "metal", nil, 16, function()
-            -- upvalues: (copy) p_u_228
-            p_u_228.page = nil
-            p_u_228:render()
-        end), {
-            9 * v251,
-            7 * v251,
-            16 * v251,
-            20 * v251
-        }, "left")
-    end
-    local v263 = 236.2 * v251 * v262
-    v232:box(v246, {
-        0,
-        v263,
-        v247,
-        1
-    }, Color3.new(1, 1, 1), 0.88).ZIndex = v246.ZIndex + 1
-    v232:text(v246, {
-        22 * v251,
-        v263 + 18 * v251,
-        392.2 * v251,
-        22.4 * v251
-    }, p_u_231.desc, 17 * v251, 690, v_u_5(234, 232, 230), {})
-    if not p_u_231.secret then
-        local v264 = v_u_4.Progress
-        local v265 = v237.value
-        local v266 = v233.all
-        if v266 then
-            v266 = v233.all[p_u_231.id]
-        end
-        local v267 = v264(p_u_231, v265, v238, v266)
-        v232:text(v246, {
-            22 * v251,
-            v263 + 53.4 * v251,
-            392.2 * v251,
-            19.8 * v251
-        }, v267, 15 * v251, 760, v_u_5(242, 238, 229), {
-            ["stroke"] = { 1.2 * v251, Color3.new(0, 0, 0) }
-        })
-        local v268 = v_u_24(v267, 15, "num") * v251 + 15 * v251
-        local v269 = {
-            22 * v251,
-            v263 + 57.8 * v251,
-            392.2 * v251 - v268,
-            11 * v251
-        }
-        v_u_53(v232, v232:hpanel(v246, v269, v_u_3.House.track, 90, v269[4] / 2, 1, 1.2, 0.88), {
-            0,
-            0,
-            392.2 * v251 - v268,
-            11 * v251
-        }, v237.frac, v237.frac >= 1 and "uncommon" or v_u_3.RarityKey[math.clamp(v238 or 1, 1, 4)])
-        v_u_227(p_u_228, v246, {
-            23 * v251,
-            v263 + 87.2 * v251,
-            392.2 * v251,
-            61.8 * v251
-        }, p_u_231, v234, v251, false)
-    end
-    local v270 = p_u_231.secret and v263 + 55 * v251 or v263 + 161 * v251
-    v_u_207(p_u_228, v246, {
-        22 * v251,
-        v270,
-        392.2 * v251,
-        120 * v251
-    }, p_u_231, v237, v251, false)
-    if v237.claim then
-        local v271 = {
-            22 * v251,
-            v270 + 116.6 * v251,
-            392.2 * v251,
-            54 * v251
-        }
-        local v272 = 19 * v251
-        v232:hbutton(v246, v271, "equip", "CLAIM", v272, function()
-            -- upvalues: (copy) p_u_228, (copy) p_u_231
-            p_u_228.api.claim(p_u_231.id)
-        end, {
-            ["strokePx"] = v272 >= 18 and 2.4 or 1.8
-        })
-    end
-    return v246
-end
-local function v_u_302(p_u_274, p_u_275, p276, p_u_277, p278)
-    -- upvalues: (copy) v_u_3, (copy) v_u_5, (copy) v_u_9, (copy) v_u_4
-    local v279 = p_u_274.sc
-    local v280 = p_u_274.state
-    local v281
-    if p_u_277.staff then
-        v281 = v280.staff and v280.staff[p_u_277.id] and 1 or 0
-    else
-        local v282 = v280.g[p_u_277.id]
-        v281 = tonumber(v282) or 0
-    end
-    local v283 = v281 > 0
-    local v284 = p_u_277.secret and 1 or math.max(v281, 1)
-    local v_u_285 = v279:n("ImageButton", p_u_275, p276, {
-        ["Name"] = p_u_277.id
-    })
-    v279:hpanel(v_u_285, {
-        0,
-        0,
-        p276[3],
-        p276[4]
-    }, p278 and v_u_3.House.rowOn or v_u_3.House.row, 90, 5, p278 and 2 or 1.5, nil, p278 and 0 or 0.86, p278 and v_u_5(255, 215, 94) or nil)
-    local v286 = p276[3] / 378.6
-    local v287 = 357.7 * v286
-    local v288 = v_u_3.Plate
-    local v289 = {
-        10.4 * v286,
-        11 * v286,
-        v287,
-        v287 * 224 / 1024
-    }
-    local v290 = {
-        ["art"] = p_u_277.steps[v284].art,
-        ["equipped"] = v283 and (p_u_277.steps[v284].equipped or "static") or "static"
-    }
-    local v291
-    if v283 then
-        v291 = p_u_274.secretFx[p_u_277.id] or nil
-    else
-        v291 = nil
-    end
-    v290.fx = v291
-    local v293 = v288(v279, v_u_285, v289, v290, function()
-        -- upvalues: (copy) p_u_274, (ref) v_u_3, (copy) v_u_285, (copy) p_u_275
-        local v292 = p_u_274.open
-        if v292 then
-            v292 = v_u_3.InView(v_u_285, p_u_275)
-        end
-        return v292
-    end)
-    if not v283 then
-        for _, v294 in v293:GetDescendants() do
-            if v294:IsA("ImageLabel") then
-                v294.ImageColor3 = v_u_5(90, 90, 96)
-            end
-        end
-    end
-    local v295, v296
-    if v280.t == p_u_277.id then
-        v295 = v_u_5(159, 245, 152)
-        v296 = "\226\156\147 EQUIPPED"
-    elseif v283 then
-        if p_u_277.staff then
-            v296 = "STAFF"
-            if p_u_277.secret or p_u_277.staff then
-                local v297 = p_u_277.accent
-                if type(v297) == "string" and #p_u_277.accent >= 6 then
-                    local v298 = Color3.fromHex
-                    local v299 = p_u_277.accent
-                    local v300
-                    v300, v295 = pcall(v298, v299)
-                    if not v300 then
-                        v295 = nil
-                    end
-                else
-                    v295 = nil
-                end
-            else
-                v295 = nil
-            end
-        elseif p_u_277.secret then
-            local v301 = p_u_277.accent
-            v295 = type(v301) == "string" and #p_u_277.accent >= 6 and Color3.fromHex(p_u_277.accent) or v_u_9
-            v296 = "SECRET"
-        else
-            v296 = v_u_4.Rarities[v281]:upper() .. " " .. v_u_4.TierNames[v281]
-            v295 = v_u_3.TierText[v281]
-        end
-    else
-        v295 = v_u_5(170, 165, 155)
-        v296 = "LOCKED"
-    end
-    v279:text(v_u_285, {
-        0,
-        93.3 * v286,
-        p276[3],
-        15 * v286
-    }, v296, 12 * v286, 900, v295, {
-        ["stroke"] = { 1.2 * v286, Color3.new(0, 0, 0) }
-    })
-    v_u_285.Activated:Connect(function()
-        -- upvalues: (copy) p_u_274, (copy) p_u_277
-        p_u_274:select(p_u_277.id, true)
-    end)
-    return v_u_285
-end
-local function v_u_363(p_u_303, p304, p305, p_u_306)
-    -- upvalues: (copy) v_u_3, (copy) v_u_5, (copy) v_u_186, (copy) v_u_42, (copy) v_u_4, (copy) v_u_24, (copy) v_u_53, (copy) v_u_62
-    local v307 = p_u_303.sc
-    local v308 = p_u_303.state
-    local v309
-    if p_u_306.staff then
-        v309 = v308.staff and v308.staff[p_u_306.id] and 1 or 0
-    else
-        local v310 = v308.g[p_u_306.id]
-        v309 = tonumber(v310) or 0
-    end
-    local v311 = v309 > 0
-    local v_u_312 = p_u_306.secret and 1 or math.max(v309, 1)
-    local v313 = v307:hpanel(p304, p305, v_u_3.House.panel, 120, 6, 1.5, nil, 0.25, v_u_5(201, 161, 60))
-    v313.ClipsDescendants = true
-    if not p_u_303.m.compact then
-        local v314 = p305[3] / 450.7
-        v_u_186(p_u_303, v313, {
-            1,
-            1,
-            p305[3] - 2,
-            205 * v314
-        }, p_u_306, v_u_312, 380 * v314, {
-            80.5 * v314,
-            18 * v314,
-            287.8 * v314,
-            16.9 * v314
-        }, 13 * v314, {
-            164.8 * v314,
-            173.2 * v314,
-            119.1 * v314,
-            16.8 * v314
-        }, 14 * v314)
-        if p_u_303.m.page then
-            local v315 = v307:hbutton(v313, {
-                8 * v314,
-                7 * v314,
-                34 * v314,
-                34 * v314
-            }, "metal", nil, 16, function()
-                -- upvalues: (copy) p_u_303
-                p_u_303.page = nil
-                p_u_303:render()
-            end)
-            v315.Name = "Retour"
-            v307:icon(v315, {
-                9 * v314,
-                7 * v314,
-                16 * v314,
-                20 * v314
-            }, "left")
-        end
-        v307:text(v313, {
-            22 * v314,
-            224 * v314,
-            404.7 * v314,
-            22.4 * v314
-        }, p_u_306.desc, 17 * v314, 690, v_u_5(234, 232, 230), {})
-        if p_u_306.staff then
-            v307:text(v313, {
-                22 * v314,
-                258 * v314,
-                404.7 * v314,
-                20 * v314
-            }, "Only visible when equipped.", 15 * v314, 760, v_u_5(221, 211, 191))
-        elseif not p_u_306.secret then
-            local v316 = v_u_42(v308, p_u_306)
-            local v317 = v_u_4.Progress
-            local v318 = v316.value
-            local v319 = v308.all
-            if v319 then
-                v319 = v308.all[p_u_306.id]
-            end
-            local v320 = v317(p_u_306, v318, v_u_312, v319)
-            v307:text(v313, {
-                22 * v314,
-                259.4 * v314,
-                404.7 * v314,
-                19.8 * v314
-            }, v320, 15 * v314, 760, v_u_5(242, 238, 229), {
-                ["stroke"] = { 1.2 * v314, Color3.new(0, 0, 0) }
-            })
-            local v321 = v_u_24(v320, 15, "num") * v314 + 15 * v314
-            local v322 = {
-                22 * v314,
-                263.8 * v314,
-                404.7 * v314 - v321,
-                11 * v314
-            }
-            local v323 = v307:hpanel(v313, v322, v_u_3.House.track, 90, v322[4] / 2, 1, 1.2, 0.88)
-            local v324 = v_u_4.TargetOf
-            local v325 = v308.all
-            if v325 then
-                v325 = v308.all[p_u_306.id]
-            end
-            local v326 = v324(p_u_306, v_u_312, v325)
-            local v327 = v_u_53
-            local v328 = {
-                0,
-                0,
-                404.7 * v314 - v321,
-                11 * v314
-            }
-            local v329
-            if v326 > 0 then
-                local v330 = v316.value / v326
-                v329 = math.clamp(v330, 0, 1) or 0
-            else
-                v329 = 0
-            end
-            v327(v307, v323, v328, v329, v311 and "uncommon" or v_u_3.RarityKey[math.clamp(v_u_312 or 1, 1, 4)])
-        end
-        local v331 = v307:hpanel(v313, {
-            23 * v314,
-            293.2 * v314,
-            404.7 * v314,
-            172 * v314
-        }, {
-            { 0, v_u_5(26, 28, 33) },
-            { 1, v_u_5(11, 12, 15) }
-        }, 90, 5, 1.2, nil, 0.88)
-        local v_u_332 = game:GetService("Players").LocalPlayer
-        local v_u_333 = v307:n("ImageLabel", v331, {
-            140 * v314,
-            60 * v314,
-            124 * v314,
-            124 * v314
-        }, {
-            ["ScaleType"] = Enum.ScaleType.Fit
-        })
-        task.spawn(function()
-            -- upvalues: (copy) v_u_332, (copy) v_u_333
-            local function v334()
-                -- upvalues: (ref) v_u_332
-                return game:GetService("Players"):GetUserThumbnailAsync(v_u_332.UserId, Enum.ThumbnailType.AvatarBust, Enum.ThumbnailSize.Size150x150)
-            end
-            local v335, v336 = pcall(v334)
-            if v335 and v_u_333.Parent then
-                v_u_333.Image = v336
-            end
-        end)
-        local v337 = v_u_332:GetAttribute("ClanTag")
-        v307:text(v331, {
-            0,
-            22 * v314,
-            404.7 * v314,
-            28 * v314
-        }, (v337 and "[" .. v337 .. "] " or "") .. v_u_332.DisplayName, 22 * v314, 900, v_u_5(255, 120, 110), {
-            ["stroke"] = { 2, Color3.new(0, 0, 0) }
-        })
-        local v338 = v_u_3.Plate
-        local v339 = {
-            94.35 * v314,
-            52 * v314,
-            216 * v314,
-            216 * v314 * 224 / 1024
-        }
-        local v340 = {
-            ["art"] = p_u_306.steps[v_u_312].art,
-            ["equipped"] = v311 and (p_u_306.steps[v_u_312].equipped or "static") or "static"
-        }
-        local v341
-        if v311 then
-            v341 = p_u_303.secretFx[p_u_306.id] or nil
-        else
-            v341 = nil
-        end
-        v340.fx = v341
-        v338(v307, v331, v339, v340, function()
-            -- upvalues: (copy) p_u_303
-            return p_u_303.open
-        end)
-        local v342 = v308.t == p_u_306.id and "EQUIPPED" or (v311 and "UNLOCKED" or "LOCKED")
-        v307:text(v313, {
-            22 * v314,
-            483.2 * v314,
-            404.7 * v314,
-            15.6 * v314
-        }, v342, 12 * v314, 900, v_u_5(217, 198, 158))
-        local v343 = {
-            22 * v314,
-            513.8 * v314,
-            (p_u_306.staff and 404.7 or 340.7) * v314,
-            54 * v314
-        }
-        if v308.t == p_u_306.id then
-            v307:hbutton(v313, v343, "metal", "EQUIPPED \194\183 REMOVE", 19 * v314, function()
-                -- upvalues: (copy) p_u_303
-                p_u_303.api.equip(nil)
-            end)
-        elseif v311 then
-            local v344 = 19 * v314
-            v307:hbutton(v313, v343, "equip", "EQUIP", v344, function()
-                -- upvalues: (copy) p_u_303, (copy) p_u_306
-                p_u_303.api.equip(p_u_306.id)
-            end, {
-                ["strokePx"] = v344 >= 18 and 2.4 or 1.8
-            })
-        else
-            v307:hbutton(v313, v343, "metal", "VIEW ACHIEVEMENT", 19 * v314, function()
-                -- upvalues: (copy) p_u_303, (copy) p_u_306
-                p_u_303.tab = "ach"
-                p_u_303.cat = p_u_306.cat
-                p_u_303:select(p_u_306.id)
-            end)
-        end
-        if not p_u_306.staff then
-            v_u_62(v307, v313, {
-                372.7 * v314,
-                513.8 * v314,
-                54 * v314,
-                54 * v314
-            }, nil, 16, function()
-                -- upvalues: (copy) p_u_303, (copy) p_u_306, (copy) v_u_312
-                p_u_303.api.preview(p_u_306, v_u_312)
-            end, "play")
-        end
-        return v313
-    end
-    local v345 = p305[3]
-    local v346 = v345 / 322.3
-    v_u_186(p_u_303, v313, {
-        1,
-        1,
-        v345 - 2,
-        83 * v346
-    }, p_u_306, v_u_312, 220.7 * v346, {
-        6 * v346,
-        5 * v346,
-        140 * v346,
-        13 * v346
-    }, 10 * v346, {
-        212.5 * v346,
-        64.8 * v346,
-        103.9 * v346,
-        15.2 * v346
-    }, 11 * v346)
-    v307:text(v313, {
-        10 * v346,
-        89 * v346,
-        302.3 * v346,
-        17.2 * v346
-    }, p_u_306.desc, 13 * v346, 690, v_u_5(234, 232, 230), {})
-    local v347 = v307:hpanel(v313, {
-        10 * v346,
-        110 * v346,
-        302.3 * v346,
-        82 * v346
-    }, {
-        { 0, v_u_5(26, 28, 33) },
-        { 1, v_u_5(11, 12, 15) }
-    }, 90, 5, 1.2, nil, 0.88)
-    local v348 = game:GetService("Players").LocalPlayer
-    local v349 = v348:GetAttribute("ClanTag")
-    v307:text(v347, {
-        0,
-        7 * v346,
-        302.3 * v346,
-        20 * v346
-    }, (v349 and "[" .. v349 .. "] " or "") .. v348.DisplayName, 16 * v346, 900, v_u_5(255, 120, 110), {
-        ["stroke"] = { 1.6, Color3.new(0, 0, 0) }
-    })
-    local v350 = 200 * v346
-    local v351 = v_u_3.Plate
-    local v352 = {
-        (302.3 * v346 - v350) / 2,
-        31 * v346,
-        v350,
-        v350 * 224 / 1024
-    }
-    local v353 = {
-        ["art"] = p_u_306.steps[v_u_312].art,
-        ["equipped"] = v311 and (p_u_306.steps[v_u_312].equipped or "static") or "static"
-    }
-    local v354
-    if v311 then
-        v354 = p_u_303.secretFx[p_u_306.id] or nil
-    else
-        v354 = nil
-    end
-    v353.fx = v354
-    v351(v307, v347, v352, v353, function()
-        -- upvalues: (copy) p_u_303
-        return p_u_303.open
-    end)
-    local v355 = v308.t == p_u_306.id and "EQUIPPED" or (v311 and "UNLOCKED" or "LOCKED")
-    v307:text(v313, {
-        10 * v346,
-        198 * v346,
-        302.3 * v346,
-        13 * v346
-    }, v355, 11 * v346, 900, v_u_5(217, 198, 158))
-    if not (p_u_306.staff or p_u_306.secret) then
-        local v356 = v_u_42(v308, p_u_306)
-        local v357 = {
-            10 * v346,
-            198 * v346,
-            302.3 * v346,
-            13 * v346
-        }
-        local v358 = v_u_4.Progress
-        local v359 = v356.value
-        local v360 = v308.all
-        if v360 then
-            v360 = v308.all[p_u_306.id]
-        end
-        v307:text(v313, v357, v358(p_u_306, v359, v_u_312, v360), 11 * v346, 760, v_u_5(242, 238, 229), {})
-    end
-    local v361 = {
-        10 * v346,
-        216 * v346,
-        302.3 * v346,
-        36 * v346
-    }
-    if v308.t == p_u_306.id then
-        v307:hbutton(v313, v361, "metal", "EQUIPPED \194\183 REMOVE", 15 * v346, function()
-            -- upvalues: (copy) p_u_303
-            p_u_303.api.equip(nil)
-        end)
-        return v313
-    end
-    if not v311 then
-        v307:hbutton(v313, v361, "metal", "VIEW ACHIEVEMENT", 15 * v346, function()
-            -- upvalues: (copy) p_u_303, (copy) p_u_306
-            p_u_303.tab = "ach"
-            p_u_303.cat = p_u_306.cat
-            p_u_303:select(p_u_306.id)
-        end)
-        return v313
-    end
-    local v362 = 16 * v346
-    v307:hbutton(v313, v361, "equip", "EQUIP", v362, function()
-        -- upvalues: (copy) p_u_303, (copy) p_u_306
-        p_u_303.api.equip(p_u_306.id)
-    end, {
-        ["strokePx"] = v362 >= 18 and 2.4 or 1.8
-    })
-    return v313
-end
-function v_u_6.new(p364, p365)
-    -- upvalues: (copy) v_u_6
-    local v366 = {
-        ["gui"] = p364,
-        ["api"] = p365,
-        ["state"] = {
-            ["v"] = {},
-            ["g"] = {},
-            ["k"] = {},
-            ["s"] = {},
-            ["all"] = {}
-        },
-        ["secretFx"] = {}
-    }
-    local v367 = {
-        ["__index"] = v_u_6
-    }
-    return setmetatable(v366, v367)
-end
-function v_u_6.defs(p368)
-    -- upvalues: (copy) v_u_4
-    local v369 = {}
-    for _, v370 in v_u_4.List do
-        table.insert(v369, v370)
-    end
-    local v371 = {}
-    for _, v372 in p368.state.s or {} do
-        local v373 = v_u_4.FromRow(v372)
-        v371[v373.id] = true
-        table.insert(v369, v373)
-    end
-    for v374 = 1, v_u_4.Cat.SecretCount - #(p368.state.s or {}) do
-        local v375 = {
-            ["id"] = "hidden-" .. v374,
-            ["steps"] = {}
-        }
-        table.insert(v369, v375)
-    end
-    return v369
-end
-function v_u_6.counts(p376, p377)
-    local v378 = {}
-    local v379 = {}
-    local v380 = 0
-    local v381 = 0
-    local v382 = {}
-    for _, v383 in p377 do
-        local v384 = v378[v383.cat] or { 0, 0 }
-        v378[v383.cat] = v384
-        local v385 = v383.hidden and 1 or #v383.steps
-        local v386
-        if v383.hidden then
-            v386 = 0
-        else
-            local v387 = p376.state.g[v383.id]
-            local v388 = tonumber(v387) or 0
-            v386 = math.min(v388, v385)
-        end
-        v384[1] = v384[1] + v386
-        v384[2] = v384[2] + v385
-        v380 = v380 + v386
-        v381 = v381 + v385
-        if not v383.hidden then
-            local v389 = p376.state.k[v383.id]
-            if (tonumber(v389) or 0) < v386 then
-                v382[v383.cat] = true
-                table.insert(v379, v383)
-            end
-        end
-    end
-    return v378, v379, v380, v381, v382
-end
-function v_u_6.select(p390, p391, _)
-    p390.sel = p391
-    p390.tierSel = nil
-    if p390.m and p390.m.page then
-        p390.page = p391
-    end
-    p390:render()
-end
-function v_u_6.SetState(p392, p393)
-    -- upvalues: (copy) v_u_3
-    if type(p393) == "table" and p393.ok then
-        p392.state = p393
-        p392.tierSel = nil
-        p392.tierFor = nil
-        p392.secretFx = {}
-        for _, v394 in p393.s or {} do
-            local v395 = p393.fx
-            if v395 then
-                v395 = p393.fx[v394[8][1][8]]
-            end
-            if v395 then
-                p392.secretFx[v394[1]] = v_u_3.SecretFx(v395[1], v395[2])
-            end
-        end
-        if p392.open then
-            p392:render()
-        end
-    end
-end
-function v_u_6.build(p_u_396)
-    -- upvalues: (copy) v_u_6, (copy) v_u_11, (copy) v_u_3, (copy) v_u_5, (copy) v_u_24
-    if p_u_396.root then
-        p_u_396.root:Destroy()
-    end
-    local v397 = workspace.CurrentCamera
-    local v398 = v_u_6.ModeOf(v397.ViewportSize)
-    p_u_396.modeName = v398
-    local v_u_399 = v_u_11[v398]
-    p_u_396.m = v_u_399
-    local v400 = Instance.new("Frame")
-    v400.Name = "Menu"
-    v400.BackgroundTransparency = 1
-    v400.AnchorPoint = Vector2.new(0.5, 0.5)
-    v400.Position = UDim2.fromScale(0.5, 0.5)
-    v400.Size = UDim2.fromScale(1, 1)
-    v400.SelectionGroup = true
-    v400.SelectionBehaviorUp = Enum.SelectionBehavior.Stop
-    v400.SelectionBehaviorDown = Enum.SelectionBehavior.Stop
-    v400.SelectionBehaviorLeft = Enum.SelectionBehavior.Stop
-    v400.SelectionBehaviorRight = Enum.SelectionBehavior.Stop
-    local v401 = Instance.new("UIAspectRatioConstraint")
-    v401.AspectRatio = v_u_399.W / v_u_399.H
-    v401.Parent = v400
-    v400.Parent = p_u_396.gui
-    p_u_396.root = v400
-    local v_u_402 = v_u_3.Scene(v400, v_u_399.W, v_u_399.H)
-    p_u_396.sc = v_u_402
-    local v403 = v_u_399.panel
-    local v_u_404 = v_u_402:hpanel(v400, v403, v_u_3.House.window, 90, 6, 2.3, 2.3, 0.84)
-    v_u_404.BackgroundTransparency = 0.08
-    v_u_404.Name = "Panel"
-    v_u_404.Active = true
-    p_u_396.panel = v_u_404
-    local v405 = v_u_402:box(v_u_404, {
-        14,
-        2 + v_u_399.top,
-        v403[3] - 28,
-        1
-    }, v_u_5(255, 217, 104), 0)
-    v_u_3.grad(v405, {
-        { 0, v_u_5(255, 217, 104), 1 },
-        { 0.5, v_u_5(255, 217, 104), 0.45 },
-        { 1, v_u_5(255, 217, 104), 1 }
-    }, 0)
-    local function v423(p406, p407, p_u_408, p409)
-        -- upvalues: (copy) p_u_396, (copy) v_u_399, (ref) v_u_24, (copy) v_u_402, (copy) v_u_404, (ref) v_u_3, (ref) v_u_5
-        local v410 = p_u_396.tab == p_u_408
-        local v411 = v_u_399.top * 0.68
-        local v412 = math.floor(v411)
-        local v413 = {
-            p406[1],
-            p406[2] + (p406[4] - v412) / 2,
-            p406[3],
-            v412
-        }
-        local v414 = v_u_399.tabIcon > 0 and (v412 * 0.62 or 0) or 0
-        local v415 = v414 > 0 and (v414 + v412 * 0.36 or 0) or 0
-        local v416 = v_u_399.tabFont
-        local v417 = p406[3] - v415 - 16
-        local v418 = v_u_24(p407, v_u_399.tabFont, "num")
-        local v419 = v417 / math.max(1, v418)
-        local v420 = v416 * math.min(1, v419)
-        local v421 = v_u_402:hbutton(v_u_404, v413, v410 and "tabOn" or "tab", p407, v420, function()
-            -- upvalues: (ref) p_u_396, (copy) p_u_408
-            if p_u_396.tab ~= p_u_408 then
-                p_u_396.tab = p_u_408
-                p_u_396.sel = nil
-                p_u_396.page = nil
-                p_u_396:render(true)
-            end
-        end, {
-            ["textGrad"] = v_u_3.House.goldText,
-            ["textX"] = v415,
-            ["strokePx"] = 2.2 * v420 / 26
-        })
-        v421.Name = "Tab_" .. p_u_408
-        v421.Selectable = true
-        if v414 > 0 then
-            v_u_402:icon(v421, {
-                v412 * 0.24,
-                (v412 - v414) / 2,
-                v414,
-                v414
-            }, p409, v410 and v_u_5(255, 217, 104) or v_u_5(190, 165, 110))
-        end
-        if not v410 then
-            for _, v422 in v421:GetChildren() do
-                if v422:IsA("TextLabel") then
-                    v422.TextTransparency = 0.3
-                end
-            end
-        end
-        return v421
-    end
-    p_u_396.tabA = v423(v_u_399.tabA, "ACHIEVEMENTS", "ach", "trophy")
-    p_u_396.tabT = v423(v_u_399.tabT, "TITLES", "tit", "gem")
-    p_u_396.summary = v_u_402:n("Frame", v_u_404, v_u_399.summary, {})
-    local v424 = v_u_402:hbutton(v_u_404, v_u_399.close, "metal", "X", 20, function()
-        -- upvalues: (copy) p_u_396
-        p_u_396.api.close()
-    end)
-    v424.Name = "Close"
-    p_u_396.closeBtn = v424
-    p_u_396.body = v_u_402:n("Frame", v_u_404, {
-        0,
-        v_u_399.top + 2,
-        v403[3],
-        v403[4] - v_u_399.top - 2
-    }, {})
-    v_u_402.dim[p_u_396.body] = Vector2.new(v403[3], v403[4] - v_u_399.top - 2)
-end
-function v_u_6.render(p_u_425, p426)
-    -- upvalues: (copy) v_u_6, (copy) v_u_24, (copy) v_u_5, (copy) v_u_3, (copy) v_u_53, (copy) v_u_4, (copy) v_u_363, (copy) v_u_273, (copy) v_u_8, (copy) v_u_7, (copy) v_u_80, (copy) v_u_142, (copy) v_u_1
-    if not p_u_425.root or (p_u_425.modeName ~= v_u_6.ModeOf(workspace.CurrentCamera.ViewportSize) or p426) then
-        p_u_425:build()
-    end
-    local v_u_427 = p_u_425.sc
-    local v428 = p_u_425.m
-    local v429 = p_u_425.state
-    local _ = v428.panel
-    local v_u_430 = v428.top + 2
-    for _, v431 in p_u_425.body:GetChildren() do
-        v431:Destroy()
-    end
-    for _, v432 in p_u_425.summary:GetChildren() do
-        v432:Destroy()
-    end
-    v_u_427:prune()
-    local v433 = p_u_425:defs()
-    local v434, v435, v436, v437, v438 = p_u_425:counts(v433)
-    local v439 = p_u_425.summary
-    local v440 = v428.summary
-    local v441 = 0
-    local v442 = 0
-    for _, v443 in v433 do
-        v441 = v441 + 1
-        if not v443.hidden then
-            local v444 = v429.g[v443.id]
-            if (tonumber(v444) or 0) > 0 then
-                v442 = v442 + 1
-            end
-        end
-    end
-    local v445
-    if p_u_425.tab == "tit" then
-        v445 = v429.staff and " earned" or " titles"
-    else
-        v442 = v436
-        v441 = v437
-        v445 = " tiers"
-    end
-    local v446 = p_u_425.modeName == "portrait" and "" or v445
-    local v447 = tostring(v442)
-    local v448 = v_u_24(v447, v428.sumFont[1], "num")
-    v_u_427:text(v439, {
-        0,
-        0,
-        v448 + 2,
-        v440[4]
-    }, v447, v428.sumFont[1], 900, v_u_5(255, 205, 70), {
-        ["stroke"] = { 1.6, Color3.new(0, 0, 0) }
-    })
-    v_u_427:text(v439, {
-        v448 + 6,
-        2,
-        v440[3],
-        v440[4] - 2
-    }, "/ " .. v441 .. v446, v428.sumFont[2], 720, v_u_5(227, 221, 207), {
-        ["stroke"] = { 1.2, Color3.new(0, 0, 0) }
-    })
-    if v428.meterW > 0 then
-        local v449 = {
-            v440[3] - v428.meterW,
-            (v440[4] - 12) / 2,
-            v428.meterW,
-            12
-        }
-        v_u_53(v_u_427, v_u_427:hpanel(v439, v449, v_u_3.House.track, 90, v449[4] / 2, 1, 1.2, 0.88), {
-            0,
-            0,
-            v428.meterW,
-            12
-        }, v441 > 0 and v442 / v441 or 0, "legendary")
-    end
-    local v450 = p_u_425.body
-    local function v452(p451)
-        -- upvalues: (copy) v_u_430
-        return {
-            p451[1],
-            p451[2] - v_u_430,
-            p451[3],
-            p451[4]
-        }
-    end
-    if p_u_425.tab == "tit" and v429.staff then
-        for v453, v454 in v429.staff do
-            local v455 = v_u_4.Staff[v453]
-            if v454 and v455 then
-                table.insert(v433, v455)
-            end
-        end
-    end
-    if v428.page and p_u_425.page then
-        local v456 = nil
-        for _, v457 in v433 do
-            if v457.id == p_u_425.page then
-                v456 = v457
-            end
-        end
-        if v456 then
-            if p_u_425.tab == "tit" then
-                local v458 = v_u_363
-                local v459 = v428.details
-                v458(p_u_425, v450, {
-                    v459[1],
-                    v459[2] - v_u_430,
-                    v459[3],
-                    v459[4]
-                }, v456)
-            else
-                local v460 = v_u_273
-                local v461 = v428.details
-                v460(p_u_425, v450, {
-                    v461[1],
-                    v461[2] - v_u_430,
-                    v461[3],
-                    v461[4]
-                }, v456)
-            end
-        end
-        p_u_425.page = nil
-    end
-    local v462 = v428.foot
-    v_u_427:text(v450, {
-        v462[1],
-        v462[2] - v_u_430,
-        v462[3],
-        v462[4]
-    }, p_u_425.tab == "tit" and v_u_4.TitleNote or v_u_4.KillsNote, v428.footFont, 690, v_u_5(221, 211, 191), {})
-    if p_u_425.tab == "tit" then
-        return p_u_425:renderTitles(v433, v452)
-    end
-    local v463 = {
-        {
-            ["count"] = #v435
-        }
-    }
-    for v464 = 1, 8 do
-        local v465 = {
-            ["key"] = v464,
-            ["name"] = v_u_8[v464],
-            ["icon"] = v_u_7[v464],
-            ["count"] = v434[v464] and (v434[v464][1] .. "/" .. v434[v464][2] or "0/0") or "0/0",
-            ["dot"] = v438[v464]
-        }
-        table.insert(v463, v465)
-    end
-    if p_u_425.cat == 0 and #v435 == 0 then
-        p_u_425.cat = 1
-    end
-    local v466 = v428.aside
-    local v467 = {
-        v466[1],
-        v466[2] - v_u_430,
-        v466[3],
-        v466[4]
-    }
-    local function v488(p468, p469, p_u_470)
-        -- upvalues: (copy) p_u_425, (copy) v_u_427, (ref) v_u_5, (ref) v_u_3
-        local v471 = p_u_425.cat == p_u_470.key
-        local v472 = v_u_427:hbutton(p468, p469, v471 and "on" or (p_u_470.pending and "tab" or "metal"), nil, 16, function()
-            -- upvalues: (ref) p_u_425, (copy) p_u_470
-            p_u_425.cat = p_u_470.key
-            p_u_425.sel = nil
-            p_u_425:render()
-        end)
-        v472.Name = "Cat_" .. p_u_470.key
-        v472.Selectable = true
-        local v473 = p469[4] / 54.1
-        local v474 = p_u_470.icon == "ic_lambo" and ({ 35, 16.5 } or { 31, 31 }) or { 31, 31 }
-        v_u_427:icon(v472, {
-            11.5 * v473 + (31 - v474[1]) / 2 * v473,
-            (p469[4] - v474[2] * v473) / 2,
-            v474[1] * v473,
-            v474[2] * v473
-        }, p_u_470.icon)
-        local v475 = v_u_5(245, 240, 255)
-        local v476 = v473 * 1.05
-        local v477 = math.min(1, v476) * 16
-        local v478 = { 1.6 * v473, Color3.new(0, 0, 0) }
-        if p_u_470.pending then
-            local v479 = v_u_427:text(v472, {
-                52 * v473,
-                0,
-                p469[3] - 52 * v473 - 40 * v473,
-                p469[4]
-            }, p_u_470.name, v477, 780, v475, {
-                ["stroke"] = v478
-            })
-            if not v471 then
-                v_u_3.grad(v479, v_u_3.House.goldText, 90)
-            end
-            if p_u_470.count > 0 then
-                local v480 = 22 * v473
-                local v481 = v_u_427:box(v472, {
-                    p469[3] - v480 - 11 * v473,
-                    (p469[4] - v480) / 2,
-                    v480,
-                    v480
-                }, Color3.new(1, 1, 1), 0)
-                v_u_3.grad(v481, {
-                    { 0, v_u_5(255, 103, 86) },
-                    { 0.59, v_u_5(189, 23, 30) },
-                    { 1, v_u_5(150, 25, 25) }
-                })
-                v_u_427:corner(v481, 5)
-                v_u_427:stroke(v481, 1, v_u_5(24, 5, 3), 0)
-                local v482 = v_u_427
-                local v483 = p_u_470.count
-                v482:text(v481, {
-                    0,
-                    0,
-                    v480,
-                    v480
-                }, tostring(v483), 14 * v473, 900, Color3.new(1, 1, 1), {})
-                return v472
-            end
-        else
-            v_u_427:text(v472, {
-                52 * v473,
-                0,
-                p469[3] - 52 * v473,
-                p469[4]
-            }, p_u_470.name, v477, 780, v475, {
-                ["stroke"] = v478
-            })
-            local v484 = v_u_427
-            local v485 = {
-                0,
-                0,
-                p469[3] - 11 * v473,
-                p469[4]
-            }
-            local v486 = p_u_470.count
-            local v487 = v473 * 1.05
-            v484:text(v472, v485, v486, math.min(1, v487) * 14, 780, v471 and Color3.new(1, 1, 1) or v_u_5(205, 200, 190), {
-                ["stroke"] = v478
-            })
-            if p_u_470.dot then
-                v_u_427:corner(v_u_427:box(v472, {
-                    p469[3] - 13 * v473,
-                    4 * v473,
-                    8 * v473,
-                    8 * v473
-                }, v_u_5(255, 88, 75), 0), 4 * v473)
-            end
-        end
-        return v472
-    end
-    if v428.vertical then
-        v488(v450, {
-            v467[1] + 3,
-            v467[2] + 2,
-            219.4,
-            56
-        }, v463[1])
-        v_u_427:text(v450, {
-            v467[1] + 9,
-            v467[2] + 65,
-            219.4,
-            31.9
-        }, "CATEGORIES", 13, 900, v_u_5(255, 205, 70), {
-            ["stroke"] = { 1.2, Color3.new(0, 0, 0) }
-        })
-        for v489 = 2, #v463 do
-            v488(v450, {
-                v467[1] + 3,
-                v467[2] + 103.9 + (v489 - 2) * 61.1,
-                219.4,
-                54.1
-            }, v463[v489])
-        end
-    else
-        local v490 = v_u_427:n("ScrollingFrame", v450, v467, {
-            ["ScrollingDirection"] = Enum.ScrollingDirection.X,
-            ["CanvasSize"] = UDim2.new()
-        })
-        local v491 = 3
-        local v492 = {}
-        for _, v493 in v463 do
-            local v494 = 52 * v467[4] / 54.1
-            local v495 = v_u_24
-            local v496 = v493.name
-            local v497 = v467[4] / 54.1 * 1.05
-            local v498 = v494 + v495(v496, math.min(1, v497) * 16, "num")
-            local v499 = v_u_24
-            local v500 = v493.count
-            local v501 = tostring(v500)
-            local v502 = v467[4] / 54.1 * 1.05
-            local v503 = v498 + v499(v501, math.min(1, v502) * 14, "num") + (v493.pending and 26 or 22)
-            table.insert(v492, { v493, v491, v503 })
-            v491 = v491 + (v503 + 6)
-        end
-        v_u_427:canvas(v490, v491, 0)
-        for _, v504 in v492 do
-            v488(v490, {
-                v504[2],
-                0,
-                v504[3],
-                v467[4]
-            }, v504[1])
-        end
-    end
-    local v505 = {}
-    for _, v506 in v433 do
-        if p_u_425.cat == 0 then
-            if not v506.hidden then
-                local v507 = v429.g[v506.id]
-                local v508 = tonumber(v507) or 0
-                local v509 = v429.k[v506.id]
-                if (tonumber(v509) or 0) < v508 then
-                    table.insert(v505, v506)
-                end
-            end
-        elseif v506.cat == p_u_425.cat then
-            table.insert(v505, v506)
-        end
-    end
-    local v510
-    if p_u_425.sel then
-        local v511 = table.find
-        v510 = v505
-        for _, v542 in v505 do
-            if v542.id == p_u_425.sel then
-                ::l89::
-                if not v511(v505, v542 or false) then
-                    ::l85::
-                    local v513
-                    if v510[1] then
-                        v513 = v510[1].id or nil
-                    else
-                        v513 = nil
-                    end
-                    p_u_425.sel = v513
-                end
-                local v514 = v428.list
-                local v515 = {
-                    v514[1],
-                    v514[2] - v_u_430,
-                    v514[3],
-                    v514[4]
-                }
-                local v516 = p_u_425.cat == 0 and "Claimable" or v_u_8[p_u_425.cat]
-                local v517 = v_u_427:text(v450, {
-                    v515[1] + 4,
-                    v515[2] + 3,
-                    v515[3] * 0.6,
-                    v428.headH * 0.64
-                }, v516, v428.headFont, 900, Color3.new(1, 1, 1), {
-                    ["stroke"] = { 2.2 * v428.headFont / 26, Color3.new(0, 0, 0) }
-                })
-                v_u_3.grad(v517, v_u_3.House.titleText, 90)
-                local v518 = {
-                    v515[1],
-                    v515[2] + 3,
-                    v515[3] - 8,
-                    v428.headH * 0.64
-                }
-                local v519 = #v510 .. " achievement" .. (#v510 > 1 and "s" or "")
-                local v520 = v428.headFont / 22
-                v_u_427:text(v450, v518, v519, math.min(1, v520) * 15, 650, v_u_5(210, 203, 189), {
-                    ["stroke"] = { 1.2, Color3.new(0, 0, 0) }
-                })
-                local v521 = {
-                    v515[1],
-                    v515[2] + v428.headH,
-                    v515[3],
-                    v515[4] - v428.headH
-                }
-                local v522 = v_u_427:n("ScrollingFrame", v450, v521, {
-                    ["ScrollBarImageColor3"] = v_u_5(255, 219, 113),
-                    ["CanvasSize"] = UDim2.new(),
-                    ["ScrollingDirection"] = Enum.ScrollingDirection.Y
-                })
-                local v523 = v428.rowGap
-                local v524 = v521[3] - 11
-                local v525 = 2
-                local v526 = {}
-                for v527, v528 in v510 do
-                    local v529 = v_u_80(p_u_425, v528, v524)
-                    v526[v527] = { v525, v529 }
-                    v525 = v525 + (v529 + v523)
-                end
-                v_u_427:canvas(v522, 0, v525 + 2)
-                p_u_425.rows = {}
-                for v530, v531 in v510 do
-                    local v532 = {
-                        3,
-                        v526[v530][1],
-                        v524,
-                        v526[v530][2]
-                    }
-                    local v533 = p_u_425.rows
-                    local v534 = v531.id
-                    local v535 = v_u_142
-                    local v536
-                    if v531.id == p_u_425.sel then
-                        v536 = not v428.page
-                    else
-                        v536 = false
-                    end
-                    v533[v534] = v535(p_u_425, v522, v532, v531, v536)
-                end
-                if not v428.page then
-                    local v537 = nil
-                    for _, v538 in v510 do
-                        if v538.id == p_u_425.sel then
-                            v537 = v538
-                        end
-                    end
-                    if v537 and not v537.hidden then
-                        local v539 = v_u_273
-                        local v540 = v428.details
-                        v539(p_u_425, v450, {
-                            v540[1],
-                            v540[2] - v_u_430,
-                            v540[3],
-                            v540[4]
-                        }, v537)
-                    elseif v537 then
-                        local v541 = v428.details
-                        p_u_425:hiddenCard(v450, {
-                            v541[1],
-                            v541[2] - v_u_430,
-                            v541[3],
-                            v541[4]
-                        })
-                    end
-                end
-                if v_u_1.SelectedObject and not v_u_1.SelectedObject:IsDescendantOf(p_u_425.root) then
-                    v_u_1.SelectedObject = nil
-                end
-                return
-            end
-        end
-        local v542 = nil
-        goto l89
-    else
-        v510 = v505
-        goto l85
-    end
-end
-function v_u_6.hiddenCard(p543, p544, p545)
-    -- upvalues: (copy) v_u_3, (copy) v_u_5
-    local v546 = p543.sc
-    local v547 = v546:hpanel(p544, p545, v_u_3.House.panel, 120, 6, 1.5, nil, 0.25, v_u_5(201, 161, 60))
-    local v548 = p545[3] / 438.2
-    local v549 = p545[4] * 0.43
-    v546:icon(v546:hpanel(v547, {
-        (p545[3] - 74 * v548) / 2,
-        v549 - 98 * v548,
-        74 * v548,
-        74 * v548
-    }, v_u_3.House.tab, 90, 37 * v548, 1.5, 1.5, 0.8), {
-        22 * v548,
-        20 * v548,
-        30 * v548,
-        34 * v548
-    }, "lock", v_u_5(235, 225, 200))
-    local v550 = v546:text(v547, {
-        0,
-        v549 - 8 * v548,
-        p545[3],
-        36 * v548
-    }, "Secret achievement", 26 * v548, 900, Color3.new(1, 1, 1), {
-        ["stroke"] = { 2 * v548, Color3.new(0, 0, 0) }
-    })
-    v_u_3.grad(v550, v_u_3.House.titleText, 90)
-    v546:text(v547, {
-        0,
-        v549 + 34 * v548,
-        p545[3],
-        22 * v548
-    }, "Keep playing to find it", 15 * v548, 700, v_u_5(220, 214, 200), {
-        ["stroke"] = { 1.2 * v548, Color3.new(0, 0, 0) }
-    })
-    return v547
-end
-function v_u_6.renderTitles(p_u_551, p552, p553)
-    -- upvalues: (copy) v_u_24, (copy) v_u_3, (copy) v_u_5, (copy) v_u_302, (copy) v_u_363
-    local v554 = p_u_551.sc
-    local v555 = p_u_551.m
-    local v_u_556 = p_u_551.state
-    local v557 = p_u_551.body
-    p_u_551.filter = p_u_551.filter or "owned"
-    local v558 = p553(v555.aside)
-    if v555.vertical then
-        v558 = p553({
-            26,
-            108,
-            781.3,
-            41.2
-        })
-    end
-    local v559 = v558[1]
-    local v560 = v555.vertical and 41.2 or v558[4]
-    local v561 = v555.page and 38 or v560
-    for _, v_u_562 in {
-        { "owned", "Owned" },
-        { "locked", "Locked" },
-        { "secrets", "Secrets" }
-    } do
-        local v563 = v555.page and (v558[3] - 16) / 3 or v_u_24(v_u_562[2], 16, "num") + 34
-        local v564 = p_u_551.filter == v_u_562[1]
-        v554:hbutton(v557, {
-            v559,
-            v558[2],
-            v563,
-            v561
-        }, v564 and "on" or "metal", v_u_562[2], v555.page and 14 or 16, function()
-            -- upvalues: (copy) p_u_551, (copy) v_u_562
-            p_u_551.filter = v_u_562[1]
-            p_u_551.sel = nil
-            p_u_551:render()
-        end)
-        v559 = v559 + (v563 + (v555.page and 8 or 9))
-    end
-    local v565 = v555.vertical and p553({
-        554.3,
-        108.6,
-        245,
-        40
-    }) or (v555.page and {
-        v558[1],
-        v558[2] + v561 + 10,
-        v558[3],
-        36
-    } or {
-        v558[1] + v558[3] - 200,
-        v558[2],
-        200,
-        v561
-    })
-    local v566 = v554:hpanel(v557, v565, v_u_3.House.track, 90, 5, 1.2, 1.2, 0.85)
-    v554:icon(v566, {
-        12,
-        (v565[4] - 17) / 2,
-        17,
-        17
-    }, "search", v_u_5(200, 194, 180))
-    local v_u_567 = v554:n("TextBox", v566, {
-        38,
-        0,
-        v565[3] - 44,
-        v565[4]
-    }, {
-        ["Text"] = p_u_551.query or "",
-        ["PlaceholderColor3"] = v_u_5(170, 165, 152),
-        ["TextColor3"] = Color3.new(1, 1, 1),
-        ["FontFace"] = Font.new(v_u_3.SANS, Enum.FontWeight.Bold),
-        ["TextXAlignment"] = Enum.TextXAlignment.Left
-    })
-    v554:on(v_u_567, function(p568)
-        -- upvalues: (copy) v_u_567, (ref) v_u_3
-        v_u_567.TextSize = 15 * p568 * v_u_3.FONT_K.sans
-    end)
-    v_u_567.FocusLost:Connect(function()
-        -- upvalues: (copy) p_u_551, (copy) v_u_567
-        p_u_551.query = v_u_567.Text
-        p_u_551:render()
-    end)
-    local v569 = string.lower(p_u_551.query or "")
-    local v570 = {}
-    for _, v571 in p552 do
-        local v572 = not v571.hidden
-        if v572 then
-            local v573
-            if v571.staff then
-                v573 = v_u_556.staff and v_u_556.staff[v571.id] and 1 or 0
-            else
-                local v574 = v_u_556.g[v571.id]
-                v573 = tonumber(v574) or 0
-            end
-            v572 = v573 > 0
-        end
-        local v575 = ((p_u_551.filter ~= "owned" or not v572) and true or false) and (((p_u_551.filter ~= "locked" or v572 or v571.secret) and true or false) and (p_u_551.filter == "secrets" and v571.secret))
-        if v575 then
-            v575 = not v571.hidden
-        end
-        if v575 and (v569 == "" or string.find(string.lower(v571.name), v569, 1, true)) then
-            table.insert(v570, v571)
-        end
-    end
-    table.sort(v570, function(p576, p577)
-        -- upvalues: (copy) v_u_556
-        local v578 = v_u_556.t == p576.id
-        if v578 == (v_u_556.t == p577.id) then
-            local v579
-            if p576.staff then
-                v579 = 6
-            elseif p576.secret then
-                v579 = p576.steps[1] and p576.steps[1].equipped ~= "static" and 5 or 1
-            else
-                local v580 = v_u_556.g[p576.id]
-                v579 = tonumber(v580) or 0
-            end
-            local v581
-            if p577.staff then
-                v581 = 6
-            elseif p577.secret then
-                v581 = p577.steps[1] and p577.steps[1].equipped ~= "static" and 5 or 1
-            else
-                local v582 = v_u_556.g[p577.id]
-                v581 = tonumber(v582) or 0
-            end
-            if v579 == v581 then
-                return (p576.order or 99) < (p577.order or 99)
-            else
-                return v581 < v579
-            end
-        else
-            return v578
-        end
-    end)
-    if p_u_551.sel then
-        for _, v583 in v570 do
-            if v583.id == p_u_551.sel then
-                v584 = true
-                ::l60::
-                if v584 then
-                    goto l62
-                end
-                goto l56
-            end
-        end
-        local v584 = nil
-        goto l60
-    else
-        ::l56::
-        local v585 = v570[1]
-        if v585 then
-            v585 = v570[1].id
-        end
-        p_u_551.sel = v585
-        ::l62::
-        local v586 = v555.vertical and p553({
-            24,
-            165.2,
-            781.3,
-            532.6
-        }) or {
-            v558[1],
-            v558[2] + v561 + 8,
-            p553(v555.list)[3],
-            p553(v555.list)[4] - v561 - 8 + (p553(v555.list)[2] - v558[2]) - 8
-        }
-        local v587 = not v555.vertical and {
-            p553(v555.list)[1],
-            p553(v555.list)[2],
-            p553(v555.list)[3],
-            p553(v555.list)[4]
-        } or v586
-        if v555.page then
-            local v588 = v565[2] + v565[4] + 6
-            v587 = {
-                v587[1],
-                v588,
-                v587[3],
-                v587[2] + v587[4] - v588
-            }
-        end
-        local v589 = v555.cols
-        local v590 = (v587[3] - 3 - (v589 - 1) * 12 - 8) / v589
-        local v591 = v590 * 120.6 / 378.6
-        local v592 = v554:n("ScrollingFrame", v557, v587, {
-            ["ScrollBarImageColor3"] = v_u_5(255, 219, 113),
-            ["CanvasSize"] = UDim2.new()
-        })
-        local v593 = #v570 / v589
-        v554:canvas(v592, 0, math.ceil(v593) * (v591 + 12) + 6)
-        for v594, v595 in v570 do
-            local v596 = (v594 - 1) % v589
-            local v597 = (v594 - 1) // v589
-            local v598 = v_u_302
-            local v599 = {
-                3 + v596 * (v590 + 12),
-                3 + v597 * (v591 + 12),
-                v590,
-                v591
-            }
-            local v600
-            if v595.id == p_u_551.sel then
-                v600 = not v555.page
-            else
-                v600 = false
-            end
-            v598(p_u_551, v592, v599, v595, v600)
-        end
-        if not v555.page then
-            local v601 = nil
-            for _, v602 in v570 do
-                if v602.id == p_u_551.sel then
-                    v601 = v602
-                end
-            end
-            local v603 = v555.vertical and p553({
-                825.3,
-                108,
-                450.7,
-                589.8
-            }) or p553(v555.details)
-            if v601 then
-                v_u_363(p_u_551, v557, v603, v601)
-            end
-        end
-        return
-    end
-end
-function v_u_6.Open(p604, p605, p606)
-    -- upvalues: (copy) v_u_4
-    p604.open = true
-    if p605 then
-        p604.tab = p605
-    end
-    if p606 then
-        p604.sel = p606
-        local v607 = v_u_4.ById[p606]
-        if v607 then
-            p604.cat = v607.cat
-        end
-    end
-    p604.gui.Enabled = true
-    p604:render(true)
-end
-function v_u_6.Close(p608)
-    -- upvalues: (copy) v_u_1
-    p608.open = false
-    p608.gui.Enabled = false
-    if v_u_1.SelectedObject and (p608.root and v_u_1.SelectedObject:IsDescendantOf(p608.root)) then
-        v_u_1.SelectedObject = nil
-    end
-end
-return v_u_6
+[10:25:14] : ================================
+[10:25:14] : URBAN RELOAD
+[10:25:14] : ACHIEVEMENT PATH FINDER
+[10:25:14] : ================================
+[10:25:14] : [SCANNING] game.ReplicatedStorage
+[10:25:15] : [SCANNING] game.Players.Guide13337.PlayerGui
+[10:25:16] : [SCANNING] game.Workspace
+[10:25:18] : [SCANNING] game.Players.Guide13337.PlayerScripts
+[10:25:18] : ================================
+[10:25:18] : SCAN COMPLETE
+[10:25:18] : Objects scanned: 110068
+[10:25:18] : Matches: 84
+[10:25:18] : ================================
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 1
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: ModuleScript
+[10:25:18] : Path: game.ReplicatedStorage.SecretFX
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 2
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: ModuleScript
+[10:25:18] : Path: game.ReplicatedStorage.DailyRewards
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 3
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Part
+[10:25:18] : Path: game.ReplicatedStorage.FX.CaseRolls.CaseRoll_Secret
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 4
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Part
+[10:25:18] : Path: game.ReplicatedStorage.FX.CaseRolls.CaseRoll_Shine_Secret
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 5
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Part
+[10:25:18] : Path: game.ReplicatedStorage.FX.CaseRolls.CaseRoll_Burst_Secret
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 6
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Model
+[10:25:18] : Path: game.ReplicatedStorage.FX.CarRoll.CarRoll_Secret
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 7
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Model
+[10:25:18] : Path: game.ReplicatedStorage.FX.CarRoll.CarRoll_Secret_Smoke
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 8
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: Part
+[10:25:18] : Path: game.ReplicatedStorage.FX.ClaimTicket
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 9
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Folder
+[10:25:18] : Path: game.ReplicatedStorage.WeaponSkins.SecretAgent
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 10
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Model
+[10:25:18] : Path: game.ReplicatedStorage.WeaponSkins.SecretAgent.G36_SecretAgent
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 11
+[10:25:18] : Name keyword: achievement
+[10:25:18] : Class: Folder
+[10:25:18] : Path: game.ReplicatedStorage.Achievements
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 12
+[10:25:18] : Name keyword: catalogue
+[10:25:18] : Class: ModuleScript
+[10:25:18] : Path: game.ReplicatedStorage.Achievements.Catalogue
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 13
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Model
+[10:25:18] : Path: game.ReplicatedStorage.CarRollFX.CarRoll_Secret
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 14
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Model
+[10:25:18] : Path: game.ReplicatedStorage.CarRollFX.CarRoll_Secret_Smoke
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 15
+[10:25:18] : Name keyword: unlock
+[10:25:18] : Class: RemoteFunction
+[10:25:18] : Path: game.ReplicatedStorage.Wardrobe.UnlockAll
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 16
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: ModuleScript
+[10:25:18] : Path: game.ReplicatedStorage.Weapons.FractureSkin.Progression
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 17
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: RemoteEvent
+[10:25:18] : Path: game.ReplicatedStorage.Remotes.PackClaimFX
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 18
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: RemoteEvent
+[10:25:18] : Path: game.ReplicatedStorage.Remotes.KillReward
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 19
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: RemoteFunction
+[10:25:18] : Path: game.ReplicatedStorage.Remotes.DailyRewards
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 20
+[10:25:18] : Name keyword: unlock
+[10:25:18] : Class: RemoteEvent
+[10:25:18] : Path: game.ReplicatedStorage.Remotes.UnlockAllSkins
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 21
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.TopbarStandard.Holders.Left.DailyRewards
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 22
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: CanvasGroup
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.RankedMatch.Resultats.Ecran.Progression
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 23
+[10:25:18] : Name keyword: ghost
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Inventory.Ghost
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 24
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Wardrobe.Menu.Main.AgentProgress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 25
+[10:25:18] : Name keyword: achievement
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.HUDButtons.Frame.Btns.AchievementsButton
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 26
+[10:25:18] : Name keyword: ghost
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Stash.Ghost
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 27
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Rewards
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 28
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Rewards.Reward_M4
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 29
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Rewards.Reward_Kevlar
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 30
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Rewards.Reward_EDrink
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 31
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Rewards.Reward_Medkit
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 32
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Join.Claim
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 33
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: TextLabel
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Join.ClaimHint
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 34
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: TextLabel
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.CommunityPack.Window.Claimed
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 35
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Clan.Menu.Window.Pages.ChestPage.Rewards
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 36
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Clan.Menu.Window.Pages.ChestPage.Claim
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 37
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Clan.Menu.Window.ChestClaim
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 38
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.Clan.Menu.Window.ChestClaim.Box.Claim
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 39
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: ScreenGui
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.DailyRewards
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 40
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.DailyRewards.Menu.Window.Claim
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 41
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AdventCalendar.Reward
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 42
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: TextLabel
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.RewardsTitle
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 43
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: TextLabel
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.RewardName
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 44
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.Action.Claim
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 45
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: UIGradient
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.Action.Claim.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 46
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: UIGradient
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.Steps.Step1.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 47
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: UIGradient
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.Steps.Step2.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 48
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: UIGradient
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.Steps.Step3.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 49
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Tiers.Skin.RewardArt
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 50
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_kills.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 51
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_flakes.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 52
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_hood.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 53
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_head.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 54
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_far.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 55
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_redzone.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 56
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_dance.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 57
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: Frame
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.Quests.Quest_time.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 58
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: UIGradient
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.PhaseTabs.Phase1.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 59
+[10:25:18] : Name keyword: progress
+[10:25:18] : Class: UIGradient
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.EvilChristmasEvent.Menu.Window.PhaseTabs.Phase2.Progress
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 60
+[10:25:18] : Name keyword: achievement
+[10:25:18] : Class: ScreenGui
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 61
+[10:25:18] : Name keyword: ghost
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.ghost
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 62
+[10:25:18] : Name keyword: drive-by
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.drive-by
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 63
+[10:25:18] : Name keyword: parkour
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.parkour-hitman
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 64
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-1
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 65
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-2
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 66
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-3
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 67
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-4
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 68
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-5
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 69
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-6
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 70
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-7
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 71
+[10:25:18] : Name keyword: hidden
+[10:25:18] : Class: ImageButton
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsMenu.Menu.Panel.Body.ScrollingFrame.hidden-8
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 72
+[10:25:18] : Name keyword: achievement
+[10:25:18] : Class: ScreenGui
+[10:25:18] : Path: game.Players.Guide13337.PlayerGui.AchievementsFX
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 73
+[10:25:18] : Name keyword: secret
+[10:25:18] : Class: Part
+[10:25:18] : Path: game.Workspace.Map.Ground.SECRET
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 74
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ProximityPrompt
+[10:25:18] : Path: game.Workspace.AtmCash.AtmCash.Hitbox.ClaimPrompt
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 75
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ProximityPrompt
+[10:25:18] : Path: game.Workspace.AtmCash.AtmCash.Hitbox.ClaimPrompt
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 76
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ProximityPrompt
+[10:25:18] : Path: game.Workspace.AtmCash.AtmCash.Hitbox.ClaimPrompt
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 77
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: ProximityPrompt
+[10:25:18] : Path: game.Workspace.AtmCash.AtmCash.Hitbox.ClaimPrompt
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 78
+[10:25:18] : Name keyword: ghost
+[10:25:18] : Class: Accessory
+[10:25:18] : Path: game.Workspace.Guide13337.Accessory (Ghostface)
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 79
+[10:25:18] : Name keyword: ghost
+[10:25:18] : Class: BindableEvent
+[10:25:18] : Path: game.Workspace.HoodLocal.GhostFeed
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 80
+[10:25:18] : Name keyword: ghost
+[10:25:18] : Class: Accessory
+[10:25:18] : Path: game.Workspace.Kurt_191667.Accessory (Ghostface)
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 81
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: LocalScript
+[10:25:18] : Path: game.Players.Guide13337.PlayerScripts.KillRewardClient
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 82
+[10:25:18] : Name keyword: claim
+[10:25:18] : Class: LocalScript
+[10:25:18] : Path: game.Players.Guide13337.PlayerScripts.PackClaimClient
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 83
+[10:25:18] : Name keyword: reward
+[10:25:18] : Class: LocalScript
+[10:25:18] : Path: game.Players.Guide13337.PlayerScripts.DailyRewardsClient
+[10:25:18] : --------------------------------
+[10:25:18] : MATCH: 84
+[10:25:18] : Name keyword: achievement
+[10:25:18] : Class: LocalScript
+[10:25:18] : Path: game.Players.Guide13337.PlayerScripts.AchievementsClient
+[10:25:18] : ================================
+[10:25:18] : ACHIEVEMENT MODULE CHECK
+[10:25:18] : ================================
+[10:25:18] : [ACHIEVEMENT OBJECT] ModuleScript game.ReplicatedStorage.Achievements.Catalogue
+[10:25:18] : [ACHIEVEMENT OBJECT] ModuleScript game.ReplicatedStorage.Achievements.Shared
+[10:25:18] : [ACHIEVEMENT OBJECT] ModuleScript game.ReplicatedStorage.Achievements.UI
+[10:25:18] : [ACHIEVEMENT OBJECT] ModuleScript game.ReplicatedStorage.Achievements.Menu
+[10:25:18] : [ACHIEVEMENT OBJECT] RemoteFunction game.ReplicatedStorage.Achievements.Remote
+[10:25:18] : [ACHIEVEMENT OBJECT] RemoteEvent game.ReplicatedStorage.Achievements.Event
