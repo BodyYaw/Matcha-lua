@@ -1,0 +1,257 @@
+
+local HUB = "Urban Reload"
+
+local lastError = nil
+local autoOpenEnabled = false
+local crateF2WasDown = false
+local crateBusy = false
+local unloading = false
+
+local OPEN_X = 1170
+local OPEN_Y = 755
+
+local SKIP_X = 1776
+local SKIP_Y = 1020
+
+local OPEN_WAIT = 0.3
+local SKIP_WAIT = 0.2
+local CRATE_CYCLE_WAIT = 0.3
+
+local CRATE_MOVE_SPEED = 0.9
+
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+local CrateMouse = LocalPlayer:GetMouse()
+
+local function setting(name, fallback)
+    local ok, value = pcall(function()
+        return UI.GetValue(name)
+    end)
+
+    if ok and value ~= nil then
+        return value
+    end
+
+    return fallback
+end
+
+pcall(function()
+    UI.RemoveTab(HUB)
+end)
+
+UI.AddTab(HUB, function(tab)
+
+    local crates = tab:Section("Auto Open Crates", "Left")
+
+    crates:Toggle(
+        "ur_auto_crates",
+        "Enabled",
+        false
+    )
+
+    crates:Text("F2 - On / Off")
+
+    crates:Text("Resolution: 1920 x 1080")
+
+    crates:Text("Open: 1170, 755")
+
+    crates:Text("Skip: 1776, 1020")
+
+    crates:Text("Move Speed: 0.8")
+
+end)
+
+local function moveCrateMouse(x, y)
+
+    if not CrateMouse then
+        return false
+    end
+
+    local startX = CrateMouse.X
+    local startY = CrateMouse.Y
+
+    local dx = x - startX
+    local dy = y - startY
+
+    local distance = math.sqrt(
+        dx * dx + dy * dy
+    )
+
+    local duration = math.clamp(
+        distance / (CRATE_MOVE_SPEED * 2500),
+        0.05,
+        1.5
+    )
+
+    local steps = math.max(
+        1,
+        math.floor(duration / 0.01)
+    )
+
+    for i = 1, steps do
+
+        if unloading or not autoOpenEnabled then
+            return false
+        end
+
+        local alpha = i / steps
+
+        local currentX = startX + dx * alpha
+        local currentY = startY + dy * alpha
+
+        mousemoveabs(
+            math.floor(currentX),
+            math.floor(currentY)
+        )
+
+        task.wait(duration / steps)
+
+    end
+
+    return true
+
+end
+
+local function runCrateCycle()
+
+    if not moveCrateMouse(OPEN_X, OPEN_Y) then
+        return
+    end
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    mouse1click()
+
+    task.wait(OPEN_WAIT)
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    if not moveCrateMouse(SKIP_X, SKIP_Y) then
+        return
+    end
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    mouse1click()
+
+    task.wait(SKIP_WAIT)
+
+    if not autoOpenEnabled then
+        return
+    end
+
+    mouse1click()
+
+    task.wait(CRATE_CYCLE_WAIT)
+
+end
+
+local function updateAutoOpen()
+
+    local down = iskeypressed(0x71)
+
+    if down and not crateF2WasDown then
+
+        local newState = not setting(
+            "ur_auto_crates",
+            false
+        )
+
+        UI.SetValue(
+            "ur_auto_crates",
+            newState
+        )
+
+    end
+
+    crateF2WasDown = down
+
+    autoOpenEnabled = setting(
+        "ur_auto_crates",
+        false
+    )
+
+    if unloading or not autoOpenEnabled then
+        return
+    end
+
+    if crateBusy then
+        return
+    end
+
+    crateBusy = true
+
+    task.spawn(function()
+
+        local ok, err = pcall(function()
+
+            while not unloading
+                and setting("ur_auto_crates", false)
+            do
+
+                autoOpenEnabled = true
+
+                if isrbxactive() then
+
+                    runCrateCycle()
+
+                else
+
+                    task.wait(0.2)
+
+                end
+
+            end
+
+        end)
+
+        if not ok then
+            warn(
+                "Auto Crates Error:",
+                tostring(err)
+            )
+        end
+
+        autoOpenEnabled = false
+        crateBusy = false
+
+    end)
+
+end
+
+print("================================")
+print("URBAN RELOAD")
+print("AUTO OPEN CRATES")
+print("================================")
+
+while not unloading do
+
+    local ok, err = pcall(function()
+        updateAutoOpen()
+    end)
+
+    if not ok and err ~= lastError then
+
+        warn(
+            "Hub Error:",
+            tostring(err)
+        )
+
+        lastError = err
+
+    end
+
+    task.wait(0.02)
+
+end
+
+autoOpenEnabled = false
+crateBusy = false
+
+print("Urban Reload Auto Crates Unloaded")
